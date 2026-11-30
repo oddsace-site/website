@@ -1,0 +1,13 @@
+Odds Ace Australia website: versions published from 01/11/2026, 07:50 AEDT to 01/12/2026, 07:51 AEDT
+Each line is one publish to oddsaceaustralia.com (a commit to the site on the main branch of github.com/oddsace-site/website):
+Sydney time, commit, what changed. The exact files of any version: https://github.com/oddsace-site/website/tree/<commit>/site
+
+15/11/2026, 21:27 AEDT  b7ea839  Results page: Version 2 coming-soon line as its own bold headline (owner's request, 15 Nov 2026)
+15/11/2026, 17:05 AEDT  ba5b30c  Results page: Rules filter (Version 1 / Version 2) and Version 2 coming-soon line (owner's yes, 15 Nov 2026)
+11/11/2026, 18:03 AEDT  b26f441  Remove the top bar (owner's request, 11 Nov 2026)
+11/11/2026, 17:41 AEDT  58c2696  New look: Montserrat, navy hero, flat orange buttons, plain wordmark and top bar (owner's pick, 11 Nov 2026)
+05/11/2026, 14:16 AEDT  75ad32f  Publish website changes
+04/11/2026, 22:01 AEDT  04882a6  Publish website changes
+04/11/2026, 21:23 AEDT  f8502ac  Publish website changes
+04/11/2026, 20:57 AEDT  736083f  Publish website changes
+04/11/2026, 17:17 AEDT  e0584e2  Publish website changes
