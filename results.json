@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-12-03T10:21:40Z",
- "updated": "Updated Thu, 3 Dec, 8:55 pm Sydney time.",
+ "generated_utc": "2026-12-03T22:21:03Z",
+ "updated": "Updated Fri, 4 Dec, 8:49 am Sydney time.",
  "rows": [
   {
    "date": "Thu, 3 Dec",
@@ -38,6 +38,42 @@
    "m": "est",
    "w": "neutral",
    "h": 1.6
+  },
+  {
+   "date": "Thu, 3 Dec",
+   "league": "NBA",
+   "game": "Sacramento Kings @ Phoenix Suns",
+   "alert": "Oso Ighodaro Over 9.5 rebounds + assists (Sportsbet '10+')",
+   "book": "Sportsbet",
+   "price": "3.00",
+   "us": "2.62",
+   "gap": "+14.4%",
+   "final": "PHO 116, SAC 101",
+   "result": "lost",
+   "t": "2026-12-03T02:00:00Z",
+   "id": "usau-2026-12-03-nba-3a7f00169e",
+   "k": "prop",
+   "m": "est",
+   "w": "neutral",
+   "h": 1.1
+  },
+  {
+   "date": "Thu, 3 Dec",
+   "league": "NBA",
+   "game": "Sacramento Kings @ Phoenix Suns",
+   "alert": "Oso Ighodaro Over 5.5 rebounds (Sportsbet '6+')",
+   "book": "Sportsbet",
+   "price": "2.27",
+   "us": "1.90",
+   "gap": "+19.5%",
+   "final": "PHO 116, SAC 101",
+   "result": "lost",
+   "t": "2026-12-03T02:00:00Z",
+   "id": "usau-2026-12-03-nba-f29a398632",
+   "k": "prop",
+   "m": "same",
+   "w": "neutral",
+   "h": 1.1
   },
   {
    "date": "Thu, 3 Dec",
@@ -40529,13 +40565,13 @@
   "clvClosed": 1901,
   "clvBeat": 1595,
   "clvAvg": 8.9,
-  "gapAvg": 12.2,
+  "gapAvg": 12.1,
   "gapMedian": 10.6,
-  "gapN": 2308,
-  "perDay": 41,
+  "gapN": 2366,
+  "perDay": 36,
   "perDayDays": 7,
   "perDayLow": 19,
-  "perDayHigh": 76,
+  "perDayHigh": 66,
   "clvBy": {
    "usau-2026-09-30-mlb-bb776eb0c5": 5.45,
    "usau-2026-09-30-mlb-bf2a576bab": 13.21,
@@ -44363,14 +44399,50 @@
    "avgU": 0.224
   },
   "runs": {
-   "checks": 976,
-   "total": 4075557,
-   "full": 410,
-   "pre": 560,
-   "day": 87307,
+   "checks": 980,
+   "total": 4088323,
+   "full": 413,
+   "pre": 561,
+   "day": 43812,
    "since": "2026-10-11T21:19:42Z",
-   "to": "2026-12-03T09:55:47Z",
+   "to": "2026-12-03T21:49:47Z",
    "recent": [
+    {
+     "t": "2026-12-03T21:44:35Z",
+     "type": "pregame",
+     "games": 2,
+     "prices": 176,
+     "books": 6,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-03T19:26:00Z",
+     "type": "full",
+     "games": 96,
+     "prices": 6798,
+     "books": 7,
+     "sent": 20,
+     "kept": 17
+    },
+    {
+     "t": "2026-12-03T17:27:00Z",
+     "type": "full",
+     "games": 14,
+     "prices": 0,
+     "books": 0,
+     "sent": 20,
+     "kept": 11
+    },
+    {
+     "t": "2026-12-03T13:27:08Z",
+     "type": "full",
+     "games": 80,
+     "prices": 5792,
+     "books": 0,
+     "sent": 7,
+     "kept": 5
+    },
     {
      "t": "2026-12-03T02:43:00Z",
      "type": "pregame",
@@ -44424,42 +44496,6 @@
      "books": 7,
      "sent": 5,
      "kept": 7
-    },
-    {
-     "t": "2026-12-02T22:43:30Z",
-     "type": "pregame",
-     "games": 45,
-     "prices": 3788,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-02T21:43:40Z",
-     "type": "pregame",
-     "games": 6,
-     "prices": 472,
-     "books": 6,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-02T19:27:00Z",
-     "type": "full",
-     "games": 126,
-     "prices": 25282,
-     "books": 7,
-     "sent": 6,
-     "kept": 8
-    },
-    {
-     "t": "2026-12-02T17:26:00Z",
-     "type": "full",
-     "games": 126,
-     "prices": 21223,
-     "books": 6,
-     "sent": 2,
-     "kept": 6
     }
    ]
   }
