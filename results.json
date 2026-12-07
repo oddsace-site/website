@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-12-07T10:21:10Z",
- "updated": "Updated Mon, 7 Dec, 8:58 pm Sydney time.",
+ "generated_utc": "2026-12-07T22:20:37Z",
+ "updated": "Updated Tue, 8 Dec, 8:50 am Sydney time.",
  "rows": [
   {
    "date": "Mon, 7 Dec",
@@ -44264,8 +44264,8 @@
   "clvAvg": 9.1,
   "gapAvg": 12.1,
   "gapMedian": 10.6,
-  "gapN": 2487,
-  "perDay": 39,
+  "gapN": 2494,
+  "perDay": 37,
   "perDayDays": 7,
   "perDayLow": 19,
   "perDayHigh": 74,
@@ -48388,14 +48388,59 @@
    "avgU": 0.214
   },
   "runs": {
-   "checks": 1029,
-   "total": 4289258,
-   "full": 431,
-   "pre": 592,
-   "day": 47761,
+   "checks": 1034,
+   "total": 4300373,
+   "full": 435,
+   "pre": 593,
+   "day": 27071,
    "since": "2026-10-11T21:19:42Z",
-   "to": "2026-12-07T09:58:46Z",
+   "to": "2026-12-07T21:50:03Z",
    "recent": [
+    {
+     "t": "2026-12-07T21:26:00Z",
+     "type": "full",
+     "games": 113,
+     "prices": 5702,
+     "books": 7,
+     "sent": 5,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-07T19:29:00Z",
+     "type": "full",
+     "games": 49,
+     "prices": 2003,
+     "books": 3,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-07T17:26:15Z",
+     "type": "full",
+     "games": 51,
+     "prices": 3004,
+     "books": 6,
+     "sent": 2,
+     "kept": 1
+    },
+    {
+     "t": "2026-12-07T16:43:28Z",
+     "type": "pregame",
+     "games": 1,
+     "prices": 42,
+     "books": 7,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-07T13:26:10Z",
+     "type": "full",
+     "games": 33,
+     "prices": 364,
+     "books": 2,
+     "sent": 0,
+     "kept": 0
+    },
     {
      "t": "2026-12-07T01:45:00Z",
      "type": "full",
@@ -48437,51 +48482,6 @@
      "type": "pregame",
      "games": 5,
      "prices": 624,
-     "books": 6,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-06T20:42:00Z",
-     "type": "pregame",
-     "games": 15,
-     "prices": 1608,
-     "books": 6,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-06T20:12:00Z",
-     "type": "pregame",
-     "games": 17,
-     "prices": 5559,
-     "books": 6,
-     "sent": 2,
-     "kept": 1
-    },
-    {
-     "t": "2026-12-06T19:36:00Z",
-     "type": "full",
-     "games": 41,
-     "prices": 4364,
-     "books": 7,
-     "sent": 1,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-06T18:43:00Z",
-     "type": "pregame",
-     "games": 13,
-     "prices": 1162,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-06T17:44:55Z",
-     "type": "pregame",
-     "games": 23,
-     "prices": 1684,
      "books": 6,
      "sent": 0,
      "kept": 0
