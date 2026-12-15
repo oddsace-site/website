@@ -2382,7 +2382,7 @@
 2026-12-07 05:00,NFL,Jacksonville Jaguars @ Chicago Bears,"JAX 9, CHI 27",2026-12-05 10:37,42.4,Ameer Abdullah Under 35.5 rushing + receiving yards,Player props,PointsBet,1.95,1.60,22.0,1.90,dropped,-6.9,lost,69 > 35.5
 2026-12-07 05:00,NFL,Jacksonville Jaguars @ Chicago Bears,"JAX 9, CHI 27",2026-12-06 00:47,28.2,Stephen Carlson Under 10.5 receiving yards,Player props,PointsBet,1.80,1.59,13.1,1.74,dropped,13.1,won,10 < 10.5
 2026-12-07 05:00,NFL,Los Angeles Chargers @ Tampa Bay Buccaneers,"LAC 12, TB 20",2026-12-06 00:47,28.2,Charlie Kolar Under 13.5 receiving yards,Player props,Unibet,1.85,1.70,8.9,,,15.4,won,6 < 13.5
-2026-12-07 05:00,NFL,Cincinnati Bengals @ Cleveland Browns,,2026-12-06 04:46,24.2,Tylan Wallace Under 15.5 receiving yards,Player props,PointsBet,1.77,1.62,9.2,,,,pending,
+2026-12-07 05:00,NFL,Cincinnati Bengals @ Cleveland Browns,"CLE 27, CIN 10",2026-12-06 04:46,24.2,Tylan Wallace Under 15.5 receiving yards,Player props,PointsBet,1.77,1.62,9.2,,,,won,"0 yards, under the 15.5 line"
 2026-12-07 05:00,NFL,Cincinnati Bengals @ Cleveland Browns,"CIN 10, CLE 27",2026-12-06 04:46,24.2,Shedeur Sanders Under 29.5 pass attempts,Player props,Ladbrokes,1.88,1.73,8.9,1.88,held,4.4,won,21 < 29.5
 2026-12-07 05:00,NFL,Washington Commanders @ Tennessee Titans,"TEN 27, WSH 20",2026-12-06 06:47,22.2,Rachaad White Under 10.5 rushing yards,Player props,TAB,1.87,1.60,16.7,,,4.6,won,0 < 10.5
 2026-12-07 05:00,NFL,Cincinnati Bengals @ Cleveland Browns,"CIN 10, CLE 27",2026-12-06 06:47,22.2,Harold Fannin Over 16.5 longest reception,Player props,TAB,2.00,1.78,12.6,,,6.4,won,Long 23 > 16.5
@@ -2396,7 +2396,7 @@
 2026-12-07 05:00,NFL,Los Angeles Chargers @ Tampa Bay Buccaneers,"LAC 12, TB 20",2026-12-06 08:45,20.2,Oronde Gadsden Under 11.5 receiving yards,Player props,Unibet,1.86,1.68,10.7,1.80,dropped,12.4,won,0 < 11.5
 2026-12-07 05:00,NFL,Jacksonville Jaguars @ Chicago Bears,"JAX 9, CHI 27",2026-12-06 08:45,20.2,Ameer Abdullah Under 30.5 rushing yards,Player props,TAB,2.00,1.73,15.9,1.72,dropped,13.4,lost,51 > 30.5
 2026-12-07 05:00,NFL,San Francisco 49ers @ New York Giants,"SF 33, NYG 23",2026-12-06 08:45,20.2,Kyle Juszczyk Under 0.5 receptions,Player props,TAB,2.45,2.27,8.2,,,10.7,won,0 receptions
-2026-12-07 05:00,NFL,Washington Commanders @ Tennessee Titans,,2026-12-06 10:44,18.3,Calvin Ridley Over 10.5 longest reception,Player props,TAB,2.00,1.77,12.7,,,-2.5,pending,
+2026-12-07 05:00,NFL,Washington Commanders @ Tennessee Titans,"TEN 27, WAS 20",2026-12-06 10:44,18.3,Calvin Ridley Over 10.5 longest reception,Player props,TAB,2.00,1.77,12.7,,,-2.5,lost,"No reception, under the 10.5 line"
 2026-12-07 05:00,NFL,Los Angeles Chargers @ Tampa Bay Buccaneers,"LAC 12, TB 20",2026-12-06 10:44,18.3,Ted Hurst Under 25.5 receiving yards,Player props,TAB,1.72,1.59,8.2,,,5.4,lost,37 > 25.5
 2026-12-07 05:00,NFL,Cincinnati Bengals @ Cleveland Browns,"CIN 10, CLE 27",2026-12-06 10:44,18.3,Samaje Perine Under 50.5 rushing + receiving yards,Player props,TAB,1.90,1.72,10.5,1.87,dropped,5.5,won,17 < 50.5
 2026-12-07 05:00,NFL,Green Bay Packers @ New Orleans Saints,"GB 33, NO 20",2026-12-07 00:47,4.2,Christian Watson Under 4.5 receptions,Player props,Unibet,2.05,1.85,10.6,2.00,dropped,11.8,won,4 < 4.5
@@ -2408,12 +2408,12 @@
 2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"MIA 10, DEN 41",2026-12-03 00:47,103.3,Greg Dulcich Under 25.5 receiving yards,Player props,PointsBet,1.87,1.70,10.2,1.77,dropped,3.7,won,20 < 25.5
 2026-12-07 08:05,NFL,Philadelphia Eagles @ Arizona Cardinals,"PHI 38, ARI 39",2026-12-03 04:39,99.4,Darius Cooper Under 30.5 receiving yards,Player props,TAB,2.00,1.73,15.5,,,,won,30 < 30.5
 2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"MIA 10, DEN 41",2026-12-03 10:41,93.4,Jonah Coleman Over 19.5 receiving yards (PointsBet '20+'),Player props,PointsBet,2.20,1.92,14.4,2.20,held,-12.6,lost,3 < 20
-2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,,2026-12-03 12:41,91.4,Jaylen Waddle Under 44.5 receiving yards,Player props,Unibet,1.87,1.71,9.6,,,8.6,pending,
+2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"DEN 41, MIA 10",2026-12-03 12:41,91.4,Jaylen Waddle Under 44.5 receiving yards,Player props,Unibet,1.87,1.71,9.6,,,8.6,won,"44 yards, under the 44.5 line"
 2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"MIA 10, DEN 41",2026-12-04 04:41,75.4,Kyle McCord Under 29.5 longest completion,Player props,TAB,1.85,1.67,10.8,,,9.7,lost,33 > 29.5
-2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,,2026-12-04 04:41,75.4,RJ Harvey Under 17.5 rushing yards,Player props,Unibet,1.88,1.74,8.1,,,7.1,pending,
+2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"DEN 41, MIA 10",2026-12-04 04:41,75.4,RJ Harvey Under 17.5 rushing yards,Player props,Unibet,1.88,1.74,8.1,,,7.1,won,"17 yards, under the 17.5 line"
 2026-12-07 08:05,NFL,Philadelphia Eagles @ Arizona Cardinals,"PHI 38, ARI 39",2026-12-04 06:41,73.4,Trey McBride Under 62.5 receiving yards,Player props,Unibet,1.83,1.64,12.0,,,12.0,lost,64 > 62.5
 2026-12-07 08:05,NFL,Philadelphia Eagles @ Arizona Cardinals,"PHI 38, ARI 39",2026-12-04 06:41,73.4,Tyler Allgeier Under 10.5 receiving yards,Player props,TAB,1.75,1.56,11.9,,,2.8,won,7 < 10.5
-2026-12-07 08:05,NFL,Philadelphia Eagles @ Arizona Cardinals,,2026-12-04 06:41,73.4,Elijah Higgins Under 10.5 receiving yards,Player props,TAB,1.87,1.67,11.9,1.72,dropped,9.9,pending,
+2026-12-07 08:05,NFL,Philadelphia Eagles @ Arizona Cardinals,"ARI 39, PHI 38",2026-12-04 06:41,73.4,Elijah Higgins Under 10.5 receiving yards,Player props,TAB,1.87,1.67,11.9,1.72,dropped,9.9,won,"0 yards, under the 10.5 line"
 2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"MIA 10, DEN 41",2026-12-04 06:41,73.4,Pat Bryant Under 30.5 receiving yards,Player props,Ladbrokes,1.87,1.71,9.1,,,16.3,lost,115 > 30.5
 2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"MIA 10, DEN 41",2026-12-04 08:44,71.3,Jonah Coleman Under 85.5 rushing yards,Player props,PointsBet,1.83,1.69,8.6,,,8.4,lost,"90 > 85.5 (FOX also 18 rush, 90 yds)"
 2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"MIA 10, DEN 41",2026-12-04 08:44,71.3,Caleb Douglas Under 45.5 receiving yards,Player props,PointsBet,1.95,1.60,21.9,,,21.9,lost,70 > 45.5
@@ -2425,7 +2425,7 @@
 2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"MIA 10, DEN 41",2026-12-06 04:46,27.3,RJ Harvey Under 2.5 receptions,Player props,Unibet,2.23,2.05,8.6,2.00,dropped,8.6,lost,5 > 2.5
 2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"MIA 10, DEN 41",2026-12-06 08:45,23.3,Jaylen Waddle Under 3.5 receptions,Player props,TAB,1.85,1.69,9.6,1.68,dropped,8.9,lost,5 receptions > 3.5
 2026-12-07 08:05,NFL,Philadelphia Eagles @ Arizona Cardinals,"PHI 38, ARI 39",2026-12-06 12:42,19.4,DeVonta Smith Under 5.5 receptions,Player props,TAB,2.00,1.82,9.8,1.75,dropped,10.6,won,4 < 5.5
-2026-12-07 08:05,NFL,Philadelphia Eagles @ Arizona Cardinals,,2026-12-07 00:47,7.3,Elijah Moore Under 10.5 receiving yards,Player props,TAB,1.85,1.69,9.5,,,,pending,
+2026-12-07 08:05,NFL,Philadelphia Eagles @ Arizona Cardinals,"ARI 39, PHI 38",2026-12-07 00:47,7.3,Elijah Moore Under 10.5 receiving yards,Player props,TAB,1.85,1.69,9.5,,,,won,"0 yards, under the 10.5 line"
 2026-12-07 08:05,NFL,Miami Dolphins @ Denver Broncos,"MIA 10, DEN 41",2026-12-07 00:47,7.3,Kyle McCord Under 31.5 pass attempts,Player props,Ladbrokes,1.88,1.71,10.1,,,8.8,won,25 < 31.5
 2026-12-07 08:05,NFL,Philadelphia Eagles @ Arizona Cardinals,"PHI 38, ARI 39",2026-12-07 06:39,1.4,Kedon Slovis Under 31.5 pass attempts,Player props,TAB,1.80,1.61,11.5,1.80,held,16.8,won,23 < 31.5
 2026-12-07 08:25,NFL,Carolina Panthers @ Minnesota Vikings,"CAR 17, MIN 30",2026-12-02 12:44,115.7,Kirk Cousins Under 33.5 pass attempts,Player props,Sportsbet,1.99,1.81,9.6,,,6.3,lost,42 attempts > 33.5
@@ -2439,7 +2439,7 @@
 2026-12-07 08:25,NFL,Carolina Panthers @ Minnesota Vikings,"CAR 17, MIN 30",2026-12-05 00:43,55.7,John Metchie Under 10.5 receiving yards,Player props,TAB,1.80,1.66,8.7,,,,won,8 < 10.5
 2026-12-07 08:25,NFL,Buffalo Bills @ New England Patriots,"BUF 24, NE 26",2026-12-05 04:50,51.6,Dawson Knox Under 12.5 receiving yards,Player props,Unibet,1.86,1.69,10.1,,,16.9,lost,20 > 12.5
 2026-12-07 08:25,NFL,Buffalo Bills @ New England Patriots,"BUF 24, NE 26",2026-12-05 08:46,47.6,Corey Kiner Over 10.5 rushing yards,Player props,TAB,1.95,1.72,13.1,,,13.1,won,16 > 10.5
-2026-12-07 08:25,NFL,Buffalo Bills @ New England Patriots,,2026-12-05 10:37,45.8,Ray Davis Under 5.5 rushing yards,Player props,TAB,2.25,2.04,10.1,1.80,dropped,10.1,pending,
+2026-12-07 08:25,NFL,Buffalo Bills @ New England Patriots,"NE 26, BUF 24",2026-12-05 10:37,45.8,Ray Davis Under 5.5 rushing yards,Player props,TAB,2.25,2.04,10.1,1.80,dropped,10.1,won,"0 yards, under the 5.5 line"
 2026-12-07 08:25,NFL,Buffalo Bills @ New England Patriots,"BUF 24, NE 26",2026-12-06 06:47,25.6,Mack Hollins Over 20.5 receiving yards,Player props,TAB,1.95,1.69,15.4,,,14.2,won,42 > 20.5
 2026-12-07 08:25,NFL,Buffalo Bills @ New England Patriots,"BUF 24, NE 26",2026-12-06 10:44,21.7,Hunter Henry Over 12.5 longest reception,Player props,TAB,2.00,1.70,17.5,1.75,dropped,15.8,won,25 > 12.5
 2026-12-07 08:25,NFL,Buffalo Bills @ New England Patriots,"BUF 24, NE 26",2026-12-06 10:44,21.7,Rhamondre Stevenson Under 14.5 rush attempts,Player props,TAB,1.75,1.58,10.6,1.72,dropped,10.8,lost,17 > 14.5
@@ -2478,22 +2478,312 @@
 2026-12-07 12:20,NFL,Houston Texans @ Pittsburgh Steelers,"HOU 10, PIT 13",2026-12-06 04:46,31.6,Darnell Washington Under 15.5 receiving yards,Player props,PointsBet,1.80,1.62,10.8,,,,lost,
 2026-12-07 12:20,NFL,Houston Texans @ Pittsburgh Steelers,"HOU 10, PIT 13",2026-12-06 08:45,27.6,Roman Wilson Under 5.5 receiving yards,Player props,TAB,2.05,1.61,27.3,,,,lost,
 2026-12-07 12:20,NFL,Houston Texans @ Pittsburgh Steelers,"HOU 10, PIT 13",2026-12-07 04:44,7.6,Woody Marks Over 2.5 receptions,Player props,PointsBet,3.40,2.74,24.2,,,,lost,
-2026-12-08 11:00,College basketball,Indiana @ Iowa,,2026-12-08 04:35,6.4,Under 138.5,Game lines,Betfair,2.11,2.00,5.5,2.13,longer,-4.4,pending,
-2026-12-08 11:00,NHL,New Jersey Devils @ New York Rangers,,2026-12-08 08:41,2.3,Timo Meier Under 0.5 points (goals + assists),Player props,PointsBet,2.45,2.26,8.4,2.15,dropped,12.4,pending,
-2026-12-08 11:00,NHL,New Jersey Devils @ New York Rangers,,2026-12-08 08:41,2.3,Timo Meier Under 0.5 assists,Player props,PointsBet,1.74,1.56,11.2,1.56,dropped,15.1,pending,
-2026-12-08 11:00,NHL,New Jersey Devils @ New York Rangers,,2026-12-08 09:54,1.1,Connor Brown Under 0.5 points (goals + assists),Player props,PointsBet,2.35,2.10,11.7,2.10,dropped,12.2,pending,
-2026-12-08 11:00,NHL,New Jersey Devils @ New York Rangers,,2026-12-08 09:54,1.1,Connor Brown Under 0.5 assists,Player props,PointsBet,1.80,1.55,16.0,1.57,dropped,16.0,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-02 04:49,151.4,Rashid Shaheed Under 25.5 receiving yards,Player props,TAB,1.80,1.63,10.3,,,,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-03 04:39,127.6,Zach Charbonnet Under 10.5 receiving yards,Player props,TAB,2.00,1.80,11.2,2.00,held,-12.9,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-05 00:43,83.5,Dak Prescott Under 37.5 pass attempts,Player props,Ladbrokes,1.88,1.74,8.0,,,9.4,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-05 06:39,77.6,Zach Charbonnet Under 16.5 rush attempts,Player props,Sportsbet,2.05,1.89,8.6,,,,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-06 06:47,53.5,Javonte Williams Under 75.5 rushing + receiving yards,Player props,TAB,1.95,1.80,8.1,1.85,dropped,5.2,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-06 06:47,53.5,Zach Charbonnet Over 19.5 rush attempts (TAB '20+'),Player props,TAB,3.10,2.68,15.7,1.80,dropped,26.2,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-06 08:45,51.5,Emanuel Wilson Under 20.5 rushing yards,Player props,TAB,1.95,1.70,15.0,1.75,dropped,2.4,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-06 10:44,49.5,AJ Barner Under 25.5 receiving yards,Player props,TAB,2.00,1.84,9.0,,,7.0,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-08 04:35,7.7,Sam Darnold Under 30.5 pass attempts,Player props,Unibet,1.92,1.73,10.9,1.91,dropped,11.0,pending,
-2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,,2026-12-08 11:55,0.3,Tory Horton Under 10.5 receiving yards,Player props,TAB,1.80,1.56,15.5,,,,pending,
-2026-12-08 13:00,NHL,Washington Capitals @ Vancouver Canucks,,2026-12-08 08:41,4.3,Dylan Strome Under 0.5 assists,Player props,PointsBet,1.95,1.71,14.1,1.67,dropped,13.8,pending,
-2026-12-08 13:00,NHL,Washington Capitals @ Vancouver Canucks,,2026-12-08 08:41,4.3,Dylan Strome Under 0.5 points (goals + assists),Player props,PointsBet,2.60,2.25,15.5,2.15,dropped,14.6,pending,
-2026-12-09 11:00,NHL,Vegas Golden Knights @ Montreal Canadiens,,2026-12-08 08:41,26.3,Montreal Canadiens -1.5,Game lines,TAB,3.60,3.25,10.8,,,,pending,
-2026-12-09 11:00,NHL,Vegas Golden Knights @ Montreal Canadiens,,2026-12-08 10:41,24.3,Vegas Golden Knights -1.5,Game lines,TAB,3.50,3.24,8.1,,,,pending,
+2026-12-08 11:00,College basketball,Indiana @ Iowa,"Indiana 91, Iowa 71",2026-12-08 04:35,6.4,Under 138.5,Game lines,Betfair,2.11,2.00,5.5,2.13,longer,-4.4,lost,162 is over the 138.5 line
+2026-12-08 11:00,NHL,New Jersey Devils @ New York Rangers,"NJD 9, NYR 2",2026-12-08 08:41,2.3,Timo Meier Under 0.5 points (goals + assists),Player props,PointsBet,2.45,2.26,8.4,2.15,dropped,12.4,lost,"He had 2 points, over the 0.5 line"
+2026-12-08 11:00,NHL,New Jersey Devils @ New York Rangers,"NJD 9, NYR 2",2026-12-08 08:41,2.3,Timo Meier Under 0.5 assists,Player props,PointsBet,1.74,1.56,11.2,1.56,dropped,15.1,lost,"He had 1 assist, over the 0.5 line"
+2026-12-08 11:00,NHL,New Jersey Devils @ New York Rangers,"NJD 9, NYR 2",2026-12-08 09:54,1.1,Connor Brown Under 0.5 points (goals + assists),Player props,PointsBet,2.35,2.10,11.7,2.10,dropped,12.2,lost,"He had 1 point, over the 0.5 line"
+2026-12-08 11:00,NHL,New Jersey Devils @ New York Rangers,"NJD 9, NYR 2",2026-12-08 09:54,1.1,Connor Brown Under 0.5 assists,Player props,PointsBet,1.80,1.55,16.0,1.57,dropped,16.0,won,"He had 0 assists, under the 0.5 line"
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-02 04:49,151.4,Rashid Shaheed Under 25.5 receiving yards,Player props,TAB,1.80,1.63,10.3,,,,won,"22 yards, under the 25.5 line"
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-03 04:39,127.6,Zach Charbonnet Under 10.5 receiving yards,Player props,TAB,2.00,1.80,11.2,2.00,held,-12.9,lost,Over the 10.5 line
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-05 00:43,83.5,Dak Prescott Under 37.5 pass attempts,Player props,Ladbrokes,1.88,1.74,8.0,,,9.4,won,"24 attempts, well under the 37.5 line"
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-05 06:39,77.6,Zach Charbonnet Under 16.5 rush attempts,Player props,Sportsbet,2.05,1.89,8.6,,,,lost,"23 carries, over the 16.5 line"
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-06 06:47,53.5,Javonte Williams Under 75.5 rushing + receiving yards,Player props,TAB,1.95,1.80,8.1,1.85,dropped,5.2,won,"46 yards, well under the 75.5 line"
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-06 06:47,53.5,Zach Charbonnet Over 19.5 rush attempts (TAB '20+'),Player props,TAB,3.10,2.68,15.7,1.80,dropped,26.2,won,"23 carries, over the 19.5 line"
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-06 08:45,51.5,Emanuel Wilson Under 20.5 rushing yards,Player props,TAB,1.95,1.70,15.0,1.75,dropped,2.4,lost,"87 yards, over the 20.5 line"
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-06 10:44,49.5,AJ Barner Under 25.5 receiving yards,Player props,TAB,2.00,1.84,9.0,,,7.0,lost,"34 yards, over the 25.5 line"
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-08 04:35,7.7,Sam Darnold Under 30.5 pass attempts,Player props,Unibet,1.92,1.73,10.9,1.91,dropped,11.0,won,"14 attempts, under the 30.5 line"
+2026-12-08 12:15,NFL,Dallas Cowboys @ Seattle Seahawks,"SEA 36, DAL 10",2026-12-08 11:55,0.3,Tory Horton Under 10.5 receiving yards,Player props,TAB,1.80,1.56,15.5,,,,won,"0 yards, under the 10.5 line"
+2026-12-08 13:00,NHL,Washington Capitals @ Vancouver Canucks,"WSH 4, VAN 2",2026-12-08 08:41,4.3,Dylan Strome Under 0.5 assists,Player props,PointsBet,1.95,1.71,14.1,1.67,dropped,13.8,won,"0 assists, under the 0.5 line"
+2026-12-08 13:00,NHL,Washington Capitals @ Vancouver Canucks,"WSH 4, VAN 2",2026-12-08 08:41,4.3,Dylan Strome Under 0.5 points (goals + assists),Player props,PointsBet,2.60,2.25,15.5,2.15,dropped,14.6,won,"0 points, under the 0.5 line"
+2026-12-09 11:00,NHL,Vegas Golden Knights @ Montreal Canadiens,"VGK 5, MTL 3",2026-12-08 08:41,26.3,Montreal Canadiens -1.5,Game lines,TAB,3.60,3.25,10.8,3.50,dropped,9.2,lost,"Montreal lost the game, so it cannot cover -1.5"
+2026-12-09 11:00,NHL,Vegas Golden Knights @ Montreal Canadiens,"VGK 5, MTL 3",2026-12-08 10:41,24.3,Vegas Golden Knights -1.5,Game lines,TAB,3.50,3.24,8.1,2.80,dropped,3.7,won,"Vegas won by 2, covering the -1.5 line"
+2026-12-09 11:00,NHL,Philadelphia Flyers @ Winnipeg Jets,"PHI 3, WPG 4",2026-12-09 04:49,6.2,Kyle Connor Over 2.5 points (goals + assists) (Ladbrokes '3+'),Player props,Ladbrokes,9.50,8.06,17.8,8.50,dropped,12.1,lost,He finished under 3 points
+2026-12-09 11:00,NHL,New York Rangers @ Carolina Hurricanes,"CAR 6, NYR 0",2026-12-09 08:42,2.3,Sebastian Aho Over 2.5 points (goals + assists) (Ladbrokes '3+'),Player props,Ladbrokes,8.25,7.36,12.1,8.25,held,16.1,won,"3 points, meeting the 3+ line"
+2026-12-09 11:30,NHL,Chicago Blackhawks @ Pittsburgh Penguins,"PIT 5, CHI 3",2026-12-09 04:49,6.7,Sam Rinzel Over 1.5 assists (Ladbrokes '2+'),Player props,Ladbrokes,11.00,9.69,13.5,,,,lost,0 assists
+2026-12-09 11:30,NHL,Chicago Blackhawks @ Pittsburgh Penguins,"PIT 5, CHI 3",2026-12-09 04:49,6.7,Sam Rinzel Over 1.5 points (goals + assists) (Ladbrokes '2+'),Player props,Ladbrokes,8.25,7.34,12.4,,,,lost,"1 point, short of 2"
+2026-12-09 11:30,NHL,Chicago Blackhawks @ Pittsburgh Penguins,"PIT 5, CHI 3",2026-12-09 09:52,1.6,Tyler Bertuzzi Over 0.5 assists,Player props,PointsBet,3.20,2.82,13.3,,,,lost,0 assists
+2026-12-09 12:00,NHL,Colorado Avalanche @ St. Louis Blues,"STL 5, COL 2",2026-12-09 00:42,11.3,St. Louis Blues -1.5,Game lines,TAB,3.50,3.14,11.4,,,,won,"Blues won by 3, covering the -1.5 line"
+2026-12-09 12:00,NHL,Colorado Avalanche @ St. Louis Blues,"STL 5, COL 2",2026-12-09 04:49,7.2,Cale Makar Over 1.5 points (goals + assists) (Ladbrokes '2+'),Player props,Ladbrokes,4.40,3.90,12.8,,,,lost,"1 point, short of 2"
+2026-12-09 12:00,NHL,Edmonton Oilers @ Minnesota Wild,"EDM 5, MIN 1",2026-12-09 04:49,7.2,Matt Boldy Over 1.5 assists (Ladbrokes '2+'),Player props,Ladbrokes,7.75,6.40,21.1,,,,lost,0 assists
+2026-12-09 12:00,NHL,Colorado Avalanche @ St. Louis Blues,"STL 5, COL 2",2026-12-09 04:49,7.2,Martin Necas Over 1.5 assists (Ladbrokes '2+'),Player props,Ladbrokes,9.00,7.52,19.7,,,,lost,0 assists
+2026-12-09 12:00,NHL,Colorado Avalanche @ St. Louis Blues,"STL 5, COL 2",2026-12-09 04:49,7.2,Cale Makar Over 1.5 assists (Ladbrokes '2+'),Player props,Ladbrokes,6.75,5.69,18.6,,,,lost,"1 assist, short of 2"
+2026-12-09 12:00,NHL,Edmonton Oilers @ Minnesota Wild,"EDM 5, MIN 1",2026-12-09 06:45,5.2,Joel Eriksson Ek Over 1.5 assists (Ladbrokes '2+'),Player props,Ladbrokes,11.50,10.18,12.9,,,,lost,0 assists
+2026-12-09 13:30,NBA,San Antonio Spurs @ Memphis Grizzlies,"SA 109, MEM 91",2026-12-09 04:49,8.7,Kris Murray Under 6.5 points,Player props,Ladbrokes,1.90,1.75,8.6,,,,won,"5 points, under the 6.5 line"
+2026-12-09 14:00,NHL,Seattle Kraken @ San Jose Sharks,"SJ 5, SEA 4",2026-12-09 08:42,5.3,Brandon Montour Over 1.5 points (goals + assists) (Ladbrokes '2+'),Player props,Ladbrokes,7.50,6.52,15.1,6.25,dropped,13.8,lost,"He had 1 point, short of 2"
+2026-12-10 10:30,College basketball,Eastern Illinois @ Kansas City,"Kansas City 82, Eastern Illinois 69",2026-12-10 00:45,9.7,Over 141.5,Game lines,Betr,2.15,2.00,7.5,,,,won,"151 total, over the 141.5 line"
+2026-12-10 11:30,NHL,Toronto Maple Leafs @ Dallas Stars,"DAL 3, TOR 0, Dec 9",2026-12-10 00:45,10.7,Jason Robertson Over 2.5 points (goals + assists) (Ladbrokes '3+'),Player props,Ladbrokes,8.75,7.69,13.8,,,,lost,He had 1 point
+2026-12-10 11:30,NHL,Toronto Maple Leafs @ Dallas Stars,"DAL 3, TOR 0, Dec 9",2026-12-10 00:45,10.7,Mikko Rantanen Over 2.5 points (goals + assists) (Ladbrokes '3+'),Player props,Ladbrokes,9.75,8.43,15.7,,,,lost,He had 1 point
+2026-12-10 13:30,NHL,San Jose Sharks @ Los Angeles Kings,"LAK 6, SJ 3",2026-12-10 00:45,12.7,Luca Cagnoni Over 1.5 points (goals + assists) (Ladbrokes '2+'),Player props,Ladbrokes,13.00,11.57,12.3,,,,lost,He had 0 points
+2026-12-10 13:30,NHL,San Jose Sharks @ Los Angeles Kings,"LA 6, SJ 3, Dec 9",2026-12-10 00:45,12.7,Artemi Panarin Over 2.5 points (goals + assists) (Ladbrokes '3+'),Player props,Ladbrokes,8.00,7.09,12.8,,,,lost,He had 2 points
+2026-12-10 13:30,NHL,San Jose Sharks @ Los Angeles Kings,"SJS 3, LAK 6",2026-12-10 11:49,1.7,Los Angeles Kings -1.5,Game lines,PointsBet,2.35,2.22,6.0,,,,won,"The Kings won by 3 goals, covering the 1.5 puck line"
+2026-12-11 11:00,NHL,Vegas Golden Knights @ Ottawa Senators,"OTT 5, VGK 2",2026-12-11 06:43,4.3,Mark Stone Under 0.5 points (goals + assists),Player props,PointsBet,2.60,2.34,11.2,,,,lost,"1 point, over the 0.5 line"
+2026-12-11 11:00,NHL,Vegas Golden Knights @ Ottawa Senators,"OTT 5, VGK 2",2026-12-11 06:43,4.3,Mark Stone Under 0.5 assists,Player props,PointsBet,1.95,1.71,14.0,,,,lost,"1 assist, over the 0.5 line"
+2026-12-11 11:00,NHL,Vegas Golden Knights @ Ottawa Senators,"OTT 5, VGK 2",2026-12-11 06:43,4.3,Shea Theodore Over 0.5 points (goals + assists),Player props,PointsBet,2.90,2.58,12.4,,,,lost,He had 0 points
+2026-12-11 11:00,NHL,Anaheim Ducks @ Montreal Canadiens,"ANA 4, MTL 3",2026-12-11 06:43,4.3,Cutter Gauthier Under 0.5 assists,Player props,PointsBet,1.77,1.56,13.2,,,,won,0 assists
+2026-12-11 11:00,NHL,Edmonton Oilers @ Buffalo Sabres,"EDM 3, BUF 1",2026-12-11 09:54,1.1,Ryan Shea Over 0.5 assists (Ladbrokes '1+'),Player props,Ladbrokes,4.00,3.46,15.6,,,,lost,0 assists
+2026-12-11 11:00,NHL,Vegas Golden Knights @ Ottawa Senators,"OTT 5, VGK 2",2026-12-11 09:54,1.1,William Karlsson Over 0.5 assists (PointsBet '1+'),Player props,PointsBet,4.50,3.98,12.9,,,,lost,He had 0 assists
+2026-12-11 11:30,NBA,New Orleans Pelicans @ Brooklyn Nets,"BKN 121, NO 116",2026-12-11 09:54,1.6,Yves Missi Under 5.5 points,Player props,Unibet,1.81,1.61,12.2,,,,lost,"He scored 7, over the 5.5 line"
+2026-12-11 11:30,NBA,New Orleans Pelicans @ Brooklyn Nets,"BKN 121, NO 116",2026-12-11 09:54,1.6,Herbert Jones Under 0.5 made threes,Player props,PointsBet,2.75,2.54,8.2,,,,lost,He made 1 three
+2026-12-11 12:00,College basketball,Air Force @ Austin Peay,"Austin Peay 76, Air Force 68",2026-12-11 10:43,1.3,Air Force,Game lines,Unibet,4.25,3.79,12.3,,,,lost,Austin Peay won
+2026-12-11 12:00,College basketball,Air Force @ Austin Peay,"Austin Peay 76, Air Force 68",2026-12-11 10:43,1.3,Air Force +7.5,Game lines,Unibet,2.10,2.00,5.0,,,,lost,"Air Force lost by 8, which does not cover +7.5"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-09 00:42,59.5,Rhamondre Stevenson Under 58.5 rushing yards,Player props,Unibet,1.88,1.72,9.4,,,,won,"34 yards, under the 58.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-10 04:43,31.5,Eli Raridon Under 22.5 receiving yards,Player props,Ladbrokes,1.85,1.68,10.2,,,,won,"0 yards, under the 22.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-10 04:43,31.5,DeMario Douglas Under 32.5 receiving yards,Player props,Unibet,1.87,1.73,8.0,,,,lost,"51 yards, over the 32.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-10 08:41,27.6,DeMario Douglas Under 31.5 receiving yards,Player props,Unibet,1.90,1.73,10.1,,,,lost,"51 yards, over the 31.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-10 10:37,25.6,DeMario Douglas Under 30.5 receiving yards,Player props,TAB,1.95,1.78,9.5,,,,lost,"51 yards, over the 30.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-11 00:48,11.4,Corey Kiner Under 21.5 rushing yards,Player props,Unibet,1.91,1.76,8.4,,,,won,"11 yards, under the 21.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-11 00:48,11.4,Aaron Jones Over 6.5 longest reception,Player props,TAB,1.87,1.66,12.8,,,,won,"Longest catch 16, over the 6.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-11 00:48,11.4,DeMario Douglas Under 2.5 receptions,Player props,Unibet,2.28,2.10,8.4,,,,lost,"He caught 3, over the 2.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-11 00:48,11.4,Tommy DeVito Under 3.5 rush attempts,Player props,Sportsbet,2.23,2.04,9.3,,,,won,"3 attempts, under the 3.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-11 00:48,11.4,Tommy DeVito Under 29.5 pass attempts,Player props,TAB,1.80,1.64,9.5,,,,lost,"33 attempts, over the 29.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-11 00:48,11.4,Hunter Henry Under 2.5 receptions,Player props,TAB,2.20,2.02,9.1,,,,lost,"3 catches, over the 2.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-11 04:50,7.4,Kirk Cousins Under 34.5,Player props,TAB,1.85,1.61,15.2,,,,lost,"38 attempts, over the 34.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-11 04:50,7.4,T.J. Hockenson Under 45.5,Player props,Ladbrokes,1.87,1.68,11.2,,,,lost,"48 yards, over the 45.5 line"
+2026-12-11 12:15,NFL,Minnesota Vikings @ New England Patriots,"MIN 10, NE 9",2026-12-11 06:43,5.5,Eli Raridon Under 20.5 receiving yards,Player props,TAB,1.85,1.67,11.1,,,,won,"0 yards, under the 20.5 line"
+2026-12-11 14:00,NBA,Denver Nuggets @ Golden State Warriors,"GSW 142, DEN 117",2026-12-11 08:43,5.3,Stephen Curry Under 26.5 points,Player props,Unibet,1.85,1.68,10.4,,,,won,"23 points, under the 26.5 line"
+2026-12-12 11:00,NHL,New York Islanders @ Carolina Hurricanes,"CAR 3, NYI 2",2026-12-11 08:43,26.3,Carolina Hurricanes -2.5,Game lines,Unibet,2.25,2.13,5.7,,,,lost,"Carolina won by 1, short of covering -2.5"
+2026-12-12 11:00,NHL,New York Rangers @ Detroit Red Wings,"NYR 5, DET 4",2026-12-12 06:46,4.2,Viktor Arvidsson Under 0.5 assists,Player props,PointsBet,1.80,1.63,10.2,,,,lost,"He had 1 assist, over the 0.5 line"
+2026-12-12 11:00,NHL,New York Rangers @ Detroit Red Wings,"NYR 5, DET 4",2026-12-12 06:46,4.2,Viktor Arvidsson Under 0.5 points (goals + assists),Player props,PointsBet,2.50,2.27,10.0,,,,lost,"He had 1 point, over the 0.5 line"
+2026-12-13 05:00,College basketball,UMBC @ Wagner,"Wagner 62, UMBC 51",2026-12-13 03:51,1.1,Under 132.5,Game lines,PointsBet,1.90,1.75,8.3,,,,won,
+2026-12-13 06:30,College basketball,Florida Atlantic @ VCU,"VCU 82, Florida Atlantic 71",2026-12-12 12:42,17.8,Florida Atlantic +14.5,Game lines,Unibet,1.85,1.58,17.3,,,,won,
+2026-12-13 07:30,NHL,Pittsburgh Penguins @ Tampa Bay Lightning,"PIT 2, TBL 1",2026-12-13 04:55,2.6,Sidney Crosby Under 0.5,Other,PointsBet,1.87,,10.3,,,,won,
+2026-12-13 07:30,NHL,Pittsburgh Penguins @ Tampa Bay Lightning,"PIT 2, TBL 1",2026-12-13 04:55,2.6,Sidney Crosby Under 0.5,Other,PointsBet,2.50,,11.2,,,,lost,1 point
+2026-12-13 11:00,NHL,Edmonton Oilers @ Ottawa Senators,"EDM 1, OTT 0",2026-12-13 04:55,6.1,Drake Batherson Under 0.5,Other,PointsBet,1.80,,10.6,,,,won,
+2026-12-13 11:00,NHL,Edmonton Oilers @ Ottawa Senators,"EDM 1, OTT 0",2026-12-13 04:55,6.1,Drake Batherson Under 0.5,Other,PointsBet,2.45,,11.1,,,,won,
+2026-12-13 11:00,NHL,Utah Mammoth @ Chicago Blackhawks,"UTA 7, CHI 1",2026-12-13 06:55,4.1,Ryan Donato Over 0.5 assists,Player props,PointsBet,4.30,3.81,12.8,4.75,longer,10.4,lost,
+2026-12-13 11:00,NHL,Utah Mammoth @ Chicago Blackhawks,"UTA 7, CHI 1",2026-12-13 08:38,2.4,Frank Nazar Under 0.5 points (goals + assists),Player props,PointsBet,2.40,2.21,8.6,,,,won,
+2026-12-13 12:00,College basketball,IU Indy @ Loyola Chicago,"Loyola Chicago 69, IU Indy 66",2026-12-12 08:48,27.2,IU Indy +12.5,Game lines,Betr,2.10,2.00,5.0,1.95,dropped,2.0,won,
+2026-12-13 14:00,NHL,Nashville Predators @ Seattle Kraken,"NSH 3, SEA 2",2026-12-13 08:38,5.4,Steven Stamkos Under 0.5 assists,Player props,PointsBet,2.05,1.77,15.8,,,,lost,2 assists
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 00:42,124.3,Xavier Worthy Under 25.5 receiving yards,Player props,TAB,1.75,1.61,8.3,,,,won,"0 yds, under the line"
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 04:49,120.2,Emmett Johnson Over 14.5 rushing yards (Sportsbet '15+'),Player props,Sportsbet,2.60,2.24,16.2,,,,lost,"4 yds, under the 14.5 line"
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 06:45,118.2,Samaje Perine Over 9.5 rush attempts (TAB '10+'),Player props,TAB,2.75,2.20,25.1,,,,lost,"6 attempts, under 10"
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 06:45,118.2,Emmett Johnson Under 11.5 rushing yards,Player props,Unibet,1.92,1.70,12.7,,,,won,"4 yds, under the 11.5 line"
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 06:45,118.2,Ja'Marr Chase Over 7.5 receptions (TAB '8+'),Player props,TAB,2.40,2.08,15.6,,,,lost,
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 06:45,118.2,Chase Brown Under 3.5 receptions,Player props,Ladbrokes,2.05,1.83,11.8,,,,lost,"4 catches, over 3.5"
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 06:45,118.2,Emmett Johnson Under 19.5 receiving yards,Player props,Ladbrokes,1.88,1.57,19.8,,,,won,
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 06:45,118.2,Chase Brown Under 8.5 rush attempts,Player props,Unibet,2.07,1.89,9.3,,,,lost,17 carries
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 06:45,118.2,Kenneth Walker Over 99.5 rushing yards (Unibet '100+'),Player props,Unibet,3.30,2.78,18.7,,,,lost,59 yards
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 06:45,118.2,Kenneth Walker Under 2.5 receptions,Player props,Ladbrokes,2.15,1.99,8.1,,,,lost,3 catches
+2026-12-14 05:00,NFL,Tennessee Titans @ Detroit Lions,"DET 31, TEN 24",2026-12-09 08:42,116.3,Tony Pollard Over 19.5 rush attempts (TAB '20+'),Player props,TAB,3.50,2.65,32.1,,,,lost,18 carries
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 08:42,116.3,Joe Burrow Under 38.5 pass attempts,Player props,Unibet,1.81,1.67,8.2,,,,won,31 attempts
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 13:42,111.3,Kenneth Walker Under 20.5 receiving yards,Player props,TAB,1.80,1.59,13.0,,,,won,"16 yds, under the 20.5 line"
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-09 13:42,111.3,Xavier Worthy Under 1.5 receptions,Player props,Unibet,2.50,2.20,13.6,,,,won,0 catches
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-10 00:45,100.2,Tetairoa McMillan Under 70.5 receiving yards,Player props,PointsBet,1.87,1.71,9.2,,,,lost,"71 yds, over 70.5"
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-10 00:45,100.2,Anthony Richardson Under 50.5 rushing yards,Player props,TAB,1.80,1.67,8.1,,,,lost,61 yds
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-10 04:43,96.3,Mike Gesicki Under 23.5 receiving yards,Player props,Ladbrokes,1.88,1.69,11.5,,,,lost,"39 yds, over the 23.5 line"
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-10 04:43,96.3,Tommy Tremble Under 20.5 receiving yards,Player props,TAB,1.95,1.69,15.6,,,,lost,87 yards
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-10 08:41,92.3,Justice Hill Under 20.5 receiving yards,Player props,TAB,1.95,1.60,21.8,,,,won,15 yds
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-10 08:41,92.3,Emeka Egbuka Under 45.5 receiving yards,Player props,TAB,1.95,1.60,21.9,,,,won,39 yds
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-10 08:41,92.3,Travis Etienne Under 10.5 receiving yards,Player props,Unibet,1.91,1.75,9.0,,,,lost,37 yds
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-10 08:41,92.3,Ted Hurst Under 1.5 receptions,Player props,Unibet,2.75,2.55,8.0,,,,lost,6 catches
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-10 08:41,92.3,Ja'Kobi Lane Under 15.5 receiving yards,Player props,Unibet,2.15,1.99,8.2,,,,lost,
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-10 08:41,92.3,Juwan Johnson Under 15.5 receiving yards,Player props,PointsBet,1.87,1.71,11.2,,,,lost,70 yards
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-10 08:41,92.3,Emmett Johnson Under 18.5 receiving yards,Player props,Unibet,1.92,1.67,14.7,,,,won,
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-10 08:41,92.3,Drake London Over 5.5 receptions (PointsBet '6+'),Player props,PointsBet,2.40,2.04,17.4,,,,won,8 catches
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-10 08:41,92.3,Chris Olave Over 5.5 receptions (TAB '6+'),Player props,TAB,2.70,2.35,14.7,,,,won,7 catches
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-10 08:41,92.3,Xavier Hutchinson Under 35.5 receiving yards,Player props,TAB,1.85,1.65,12.0,,,,lost,47 yards
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-10 08:41,92.3,Darren Waller Under 24.5 receiving yards,Player props,Unibet,1.92,1.76,9.1,,,,void,Did not play
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-10 08:41,92.3,Ted Hurst Under 24.5 receiving yards,Player props,Unibet,2.23,1.94,15.3,,,,lost,75 yards
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-10 08:41,92.3,Rashod Bateman Under 28.5 receiving yards,Player props,Unibet,1.92,1.70,13.1,,,,void,Did not play
+2026-12-14 05:00,NFL,Denver Broncos @ New York Jets,"DEN 24, NYJ 22",2026-12-10 08:41,92.3,Breece Hall Under 20.5 receiving yards,Player props,TAB,1.85,1.66,11.2,,,,won,
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-10 10:37,90.4,KC Concepcion Under 40.5 receiving yards,Player props,TAB,1.90,1.76,8.0,,,,lost,79 yards
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-10 10:37,90.4,Drake London Under 65.5 receiving yards,Player props,TAB,1.80,1.64,9.9,,,,lost,126 yards
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-10 10:37,90.4,Xavier Worthy Under 25.5 receiving yards,Player props,PointsBet,1.80,1.63,10.3,,,,won,0 yards
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-10 10:37,90.4,Mark Andrews Under 25.5 receiving yards,Player props,TAB,1.95,1.79,8.9,,,,won,
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-11 00:48,76.2,Justice Hill Under 18.5 receiving yards,Player props,Unibet,1.89,1.73,9.1,,,,won,15 yds
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,"CHI 29, MIA 23",2026-12-11 00:48,76.2,Caleb Williams Under 14.5 rushing yards,Player props,Ladbrokes,1.85,1.64,12.9,,,,lost,20 yds
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-11 00:48,76.2,Justice Hill Under 5.5 rush attempts,Player props,Sportsbet,2.05,1.88,9.3,,,,won,4 attempts
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-11 00:48,76.2,Woody Marks Under 20.5 receiving yards,Player props,TAB,1.75,1.58,10.6,,,,won,"15 yds, under the line"
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-11 00:48,76.2,Justice Hill Under 45.5 rushing + receiving yards,Player props,TAB,1.85,1.62,13.9,,,,lost,99 yds
+2026-12-14 05:00,NFL,Denver Broncos @ New York Jets,"DEN 24, NYJ 22",2026-12-11 00:48,76.2,Geno Smith Under 32.5 pass attempts,Player props,Unibet,1.75,1.62,8.0,,,,lost,39 attempts
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-11 00:48,76.2,Xavier Worthy Under 23.5 receiving yards,Player props,Ladbrokes,1.85,1.64,13.2,,,,won,"0 yds, under the line"
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-11 00:48,76.2,Ted Hurst Under 30.5 receiving yards,Player props,PointsBet,1.80,1.61,12.0,,,,lost,75 yds
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-11 00:48,76.2,Jacoby Brissett Under 35.5 pass attempts,Player props,Unibet,1.89,1.69,12.1,,,,won,28 attempts
+2026-12-14 05:00,NFL,Tennessee Titans @ Detroit Lions,"DET 31, TEN 24",2026-12-11 00:48,76.2,Tony Pollard Under 19.5 receiving yards,Player props,Unibet,1.86,1.67,10.1,,,,won,16 yards
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-11 00:48,76.2,Saquon Barkley Under 1.5 receptions,Player props,Unibet,1.65,1.51,9.2,,,,won,1 catch
+2026-12-14 05:00,NFL,Tennessee Titans @ Detroit Lions,"DET 31, TEN 24",2026-12-11 00:48,76.2,Jared Goff Over 0.5 interceptions thrown,Player props,Unibet,2.95,2.56,15.1,,,,lost,No interceptions
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-11 00:48,76.2,Matthew Hibner Under 10.5 receiving yards,Player props,Unibet,2.07,1.91,8.7,,,,lost,47 yards
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,,2026-12-11 00:48,76.2,Andrei Iosivas Under 20.5 receiving yards,Player props,TAB,2.05,1.82,12.5,,,,pending,
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-11 00:48,76.2,Andy Dalton Over 0.5 passing TDs,Player props,PointsBet,1.87,1.58,12.7,,,,won,
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-11 04:50,72.2,Austin Ekeler Under 15.5,Player props,Unibet,1.87,1.71,9.2,,,,won,"2 yds, under the line"
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-11 04:50,72.2,Deion Burks Under 15.5,Player props,PointsBet,1.77,1.64,8.0,,,,won,13 yds
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-11 04:50,72.2,Shedeur Sanders Under 30.5,Player props,TAB,1.87,1.68,11.2,,,,won,23 yds
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,"CHI 29, MIA 23",2026-12-11 04:50,72.2,Stephen Carlson Under 12.5,Player props,Ladbrokes,1.88,1.72,9.2,,,,won,0 yds
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-11 04:50,72.2,Cade Otton Under 30.5,Player props,PointsBet,1.74,1.61,8.2,,,,lost,65 yards
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-11 04:50,72.2,Harold Fannin Under 3.5,Player props,Unibet,2.28,2.07,10.1,,,,lost,6 catches
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-11 04:50,72.2,Jacory Croskey-Merritt Under 10.5,Player props,Unibet,1.94,1.75,10.7,,,,won,
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-11 04:50,72.2,KC Concepcion Under 3.5,Player props,Unibet,2.15,1.98,8.8,,,,lost,9 catches
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-11 04:50,72.2,Jonathan Taylor Under 2.5,Player props,Ladbrokes,2.15,1.96,9.7,,,,lost,4 catches
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-11 04:50,72.2,Treylon Burks Under 35.5,Player props,PointsBet,1.80,1.65,9.1,,,,won,
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-11 06:43,70.3,Andy Dalton Under 29.5 pass attempts,Player props,Unibet,1.71,1.57,8.7,,,,lost,41 attempts
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,,2026-12-11 06:43,70.3,Jahan Dotson Under 21.5 receiving yards,Player props,Sportsbet,1.88,1.67,12.5,,,,pending,
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-11 06:43,70.3,Jayden Daniels Under 30.5 rushing yards,Player props,PointsBet,1.80,1.62,11.1,,,,lost,75 yards
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,,2026-12-11 08:43,68.3,John Metchie Under 10.5 receiving yards,Player props,TAB,2.00,1.71,16.8,,,,pending,
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-11 08:43,68.3,C.J. Stroud Under 10.5 rushing yards,Player props,TAB,2.15,1.94,10.7,,,,lost,"11 yds, over the 10.5 line"
+2026-12-14 05:00,NFL,Denver Broncos @ New York Jets,"DEN 24, NYJ 22",2026-12-11 08:43,68.3,Garrett Wilson Under 55.5 receiving yards,Player props,TAB,1.90,1.75,8.5,,,,won,46 yds
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,"CHI 29, MIA 23",2026-12-11 08:43,68.3,Caleb Williams Over 0.5 interceptions thrown,Player props,TAB,2.60,2.31,12.7,,,,won,1 interception
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-11 08:43,68.3,Marvin Harrison Under 35.5 receiving yards,Player props,TAB,1.85,1.69,9.4,,,,lost,38 yards
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-11 08:43,68.3,Denzel Boston Under 35.5 receiving yards,Player props,TAB,1.80,1.64,9.9,,,,won,
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-11 10:43,66.3,Jonathan Taylor Under 18.5 rush attempts,Player props,Sportsbet,1.84,1.58,16.3,,,,lost,31 attempts
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-11 10:43,66.3,Jayden Daniels Over 249.5 passing yards (TAB '250+'),Player props,TAB,3.00,2.59,15.9,,,,lost,79 yds
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-11 10:43,66.3,Jacoby Brissett Under 39.5 longest completion,Player props,TAB,1.80,1.65,9.4,,,,lost,
+2026-12-14 05:00,NFL,Denver Broncos @ New York Jets,"DEN 24, NYJ 22",2026-12-11 10:43,66.3,Adonai Mitchell Under 30.5 receiving yards,Player props,TAB,2.00,1.81,10.4,,,,won,
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-11 10:43,66.3,Chase Brown Under 21.5 receiving yards,Player props,Unibet,1.85,1.69,9.8,,,,lost,30 yards
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-11 10:43,66.3,Darren Waller Under 25.5 receiving yards,Player props,TAB,1.85,1.70,9.0,,,,void,Player did not play
+2026-12-14 05:00,NFL,Denver Broncos @ New York Jets,"DEN 24, NYJ 22",2026-12-12 00:47,52.2,Braelon Allen Under 11.5 rush attempts,Player props,Ladbrokes,1.94,1.77,9.5,,,,lost,16 carries
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-12 00:47,52.2,Dyami Brown Under 15.5 receiving yards,Player props,PointsBet,1.80,1.60,12.4,,,,won,
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-12 00:47,52.2,Samaje Perine Under 45.5 rushing + receiving yards,Player props,PointsBet,1.87,1.68,11.7,,,,won,
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-12 04:40,48.3,Bucky Irving Under 22.5 receiving yards,Player props,Unibet,1.86,1.68,10.7,,,,won,
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-12 04:40,48.3,Derrick Henry Under 68.5 rushing yards,Player props,Unibet,1.88,1.65,14.1,,,,won,
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,"CHI 29, MIA 23",2026-12-12 06:46,46.2,Stephen Carlson Under 12.5 receiving yards,Player props,Unibet,1.88,1.72,9.2,,,,won,0 yds
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-12 06:46,46.2,Justice Hill Under 20.5 rushing yards,Player props,Unibet,1.98,1.83,8.4,,,,lost,84 yards
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-12 06:46,46.2,Ted Hurst Under 26.5 receiving yards,Player props,Unibet,2.15,1.98,8.8,,,,lost,75 yards
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-12 06:46,46.2,Zay Flowers Under 5.5 receptions,Player props,Sportsbet,2.12,1.96,8.3,,,,won,
+2026-12-14 05:00,NFL,Denver Broncos @ New York Jets,"DEN 24, NYJ 22",2026-12-12 06:46,46.2,Breece Hall Under 50.5 rushing yards,Player props,TAB,1.95,1.78,9.7,,,,won,
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-12 08:48,44.2,Laquon Treadwell Under 22.5 receiving yards,Player props,Unibet,1.86,1.72,8.1,,,,lost,56 yds
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,"CHI 29, MIA 23",2026-12-12 08:48,44.2,Malik Willis Over 0.5 passing TDs,Player props,PointsBet,2.25,1.98,13.8,,,,void,Player did not play
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-12 08:48,44.2,Joe Burrow Under 38.5 longest completion,Player props,TAB,1.95,1.79,8.9,,,,won,22 is under 38.5
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-12 08:48,44.2,Mark Andrews Under 2.5 receptions,Player props,Unibet,2.43,2.23,9.1,,,,won,
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-12 08:48,44.2,Ja'Kobi Lane Over 29.5 receiving yards (TAB '30+'),Player props,TAB,2.60,2.29,13.6,,,,won,
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,,2026-12-12 08:48,44.2,Zavion Thomas Under 20.5 receiving yards,Player props,PointsBet,1.80,1.67,8.0,,,,pending,
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-12 10:50,42.2,Ja'Kobi Lane Under 29.5 receiving yards,Player props,Unibet,1.98,1.80,10.1,,,,lost,
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-12 10:50,42.2,Cade Otton Under 27.5 receiving yards,Player props,Unibet,1.90,1.74,9.3,,,,lost,65 yards
+2026-12-14 05:00,NFL,Denver Broncos @ New York Jets,"DEN 24, NYJ 22",2026-12-12 12:42,40.3,Courtland Sutton Under 25.5 receiving yards,Player props,PointsBet,1.77,1.63,8.4,,,,won,
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-13 00:46,28.2,Spencer Rattler Under 18.5 rushing yards,Player props,Unibet,1.81,1.67,8.5,,,,won,"18 yds, under 18.5"
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-13 00:46,28.2,Anthony Richardson Under 9.5 rush attempts,Player props,Ladbrokes,1.94,1.77,9.5,,,,won,9 attempts
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-13 00:46,28.2,Matthew Hibner Under 11.5 receiving yards,Player props,Unibet,2.17,1.91,13.9,,,,lost,47 yds
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-13 00:46,28.2,Jacory Croskey-Merritt Under 15.5 rush attempts,Player props,Unibet,1.75,1.61,8.8,,,,lost,17 carries
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-13 00:46,28.2,Austin Ekeler Under 16.5 receiving yards,Player props,Unibet,1.89,1.62,16.6,,,,won,
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-13 00:46,28.2,Jacoby Brissett Under 37.5 longest completion,Player props,TAB,1.95,1.80,8.1,,,,lost,
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-13 04:55,24.1,Joe Burrow Under 38.5,Other,Unibet,1.89,,8.6,,,,won,31 is under the 38.5 line
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-13 04:55,24.1,Samaje Perine Under 45.5,Other,PointsBet,1.83,,9.7,,,,won,21 is under the 45.5 line
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-13 04:55,24.1,Ted Hurst Under 26.5,Other,Unibet,2.23,,8.4,,,,lost,75 yds
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,,2026-12-13 04:55,24.1,Noah Fant Under 15.5,Other,PointsBet,1.74,,9.0,,,,pending,
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-13 04:55,24.1,Jonathan Taylor Under 2.5,Other,Unibet,2.20,,11.0,,,,lost,4 receptions
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,,2026-12-13 04:55,24.1,Dyami Brown Over 1.5,Other,Ladbrokes,2.25,,13.4,,,,pending,
+2026-12-14 05:00,NFL,Tennessee Titans @ Detroit Lions,"DET 31, TEN 24",2026-12-13 06:55,22.1,Gunnar Helm Under 21.5 receiving yards,Player props,Unibet,1.98,1.82,8.5,,,,lost,63 yards
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-13 06:55,22.1,Marlin Klein Under 15.5 receiving yards,Player props,PointsBet,1.80,1.63,10.4,,,,won,
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,,2026-12-13 06:55,22.1,Harold Fannin Over 15.5 longest reception,Player props,TAB,1.87,1.65,13.5,,,,pending,
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,"CHI 29, MIA 23",2026-12-13 08:38,20.4,Kaytron Allen Under 8.5 rush attempts,Player props,Sportsbet,1.76,1.61,9.2,,,,lost,15 attempts
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,"CHI 29, MIA 23",2026-12-13 08:38,20.4,Jaylen Wright Under 1.5 receptions,Player props,Sportsbet,2.19,1.96,11.7,,,,lost,3 receptions
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-13 08:38,20.4,Chris Godwin Over 10.5 longest reception,Player props,TAB,2.05,1.82,12.5,,,,void,Player did not play
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-13 08:38,20.4,Bucky Irving Under 20.5 rush attempts,Player props,TAB,2.10,1.91,10.3,,,,won,17 attempts
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-13 08:38,20.4,Andy Dalton Under 30.5 pass attempts,Player props,TAB,1.68,1.48,13.3,,,,lost,41 attempts
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-13 08:38,20.4,Jonathan Taylor Under 18.5 rush attempts,Player props,TAB,2.10,1.91,10.3,,,,lost,31 carries
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-13 08:38,20.4,Van Jefferson Over 1.5 receptions (TAB '2+'),Player props,TAB,2.90,2.48,17.0,,,,lost,1 catch
+2026-12-14 05:00,NFL,Denver Broncos @ New York Jets,"DEN 24, NYJ 22",2026-12-13 08:38,20.4,Braelon Allen Under 10.5 rush attempts,Player props,TAB,2.15,1.91,12.9,,,,lost,16 carries
+2026-12-14 05:00,NFL,Houston Texans @ Washington Commanders,"WAS 22, HOU 19",2026-12-13 08:38,20.4,Woody Marks Under 14.5 rush attempts,Player props,TAB,1.95,1.66,17.2,,,,won,"13 attempts, under the line"
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,,2026-12-13 08:38,20.4,Noah Fant Over 9.5 longest reception (TAB '10+'),Player props,TAB,2.25,2.00,12.5,,,,pending,
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-13 10:43,18.3,Samaje Perine Under 32.5 rushing yards,Player props,Ladbrokes,1.88,1.73,8.5,,,,won,14 yards
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-13 10:43,18.3,Jerry Jeudy Under 13.5 receiving yards,Player props,Sportsbet,1.88,1.65,14.0,,,,lost,15 yards
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-13 10:43,18.3,Spencer Rattler Under 31.5 pass attempts,Player props,Unibet,1.94,1.79,8.2,,,,lost,35 attempts
+2026-12-14 05:00,NHL,Boston Bruins @ Carolina Hurricanes,,2026-12-13 10:43,18.3,Carolina Hurricanes -2.5,Game lines,Unibet,2.48,2.27,9.5,,,,pending,
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-13 10:46,18.2,Patrick Mahomes Under 35.5 pass attempts,Player props,Unibet,1.92,1.71,12.5,,,,won,34 is under the 35.5 line
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-13 10:46,18.2,Travis Kelce Under 3.5 receptions,Player props,Unibet,2.28,2.09,9.0,,,,lost,7 catches
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-14 04:01,1.0,Bucky Irving Under 23.5 receiving yards,Player props,Unibet,1.85,1.69,9.7,,,,won,10 yds
+2026-12-14 05:00,NFL,Indianapolis Colts @ Philadelphia Eagles,"IND 27, PHI 0",2026-12-14 04:01,1.0,Anthony Richardson Under 10.5 rush attempts,Player props,TAB,1.60,1.47,8.8,,,,won,9 attempts
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,"CHI 29, MIA 23",2026-12-14 04:01,1.0,Stephen Carlson Under 13.5 receiving yards,Player props,Unibet,1.88,1.63,15.3,,,,won,0 yds
+2026-12-14 05:00,NFL,Denver Broncos @ New York Jets,"DEN 24, NYJ 22",2026-12-14 04:01,1.0,Courtland Sutton Under 25.5 receiving yards,Player props,TAB,1.87,1.70,10.2,,,,won,15 yds
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-14 04:01,1.0,Derrick Henry Under 12.5 receiving yards,Player props,Unibet,1.83,1.69,8.3,,,,won,0 yds
+2026-12-14 05:00,NFL,Atlanta Falcons @ Cleveland Browns,"CLE 27, ATL 13",2026-12-14 04:01,1.0,Bijan Robinson Under 22.5 rush attempts,Player props,TAB,1.75,1.61,8.8,,,,won,8 attempts
+2026-12-14 05:00,NFL,Tampa Bay Buccaneers @ Baltimore Ravens,"TB 33, BAL 32",2026-12-14 04:01,1.0,Ted Hurst Under 2.5 receptions,Player props,Unibet,2.00,1.79,11.9,,,,lost,6 catches
+2026-12-14 05:00,NFL,New Orleans Saints @ Carolina Panthers,"CAR 52, NO 35",2026-12-14 04:01,1.0,Tommy Tremble Under 14.5 longest reception,Player props,TAB,1.95,1.79,8.8,,,,lost,
+2026-12-14 05:00,NFL,Chicago Bears @ Miami Dolphins,"CHI 29, MIA 23",2026-12-14 04:01,1.0,Jaylen Wright Under 8.5 rush attempts,Player props,TAB,2.30,2.08,10.9,,,,lost,9 carries
+2026-12-14 05:00,NFL,Kansas City Chiefs @ Cincinnati Bengals,"CIN 30, KC 20",2026-12-14 04:01,1.0,Joe Burrow Under 38.5 pass attempts,Player props,Unibet,1.89,1.61,17.4,,,,won,31 attempts
+2026-12-14 05:00,NFL,Tennessee Titans @ Detroit Lions,"DET 31, TEN 24",2026-12-14 04:01,1.0,Gunnar Helm Under 25.5 receiving yards,Player props,TAB,1.72,1.57,9.5,,,,lost,63 yards
+2026-12-14 07:30,NBA,Toronto Raptors @ Oklahoma City Thunder,"OKC 116, TOR 110",2026-12-14 06:37,0.9,Aday Mara Under 1.5 assists,Player props,Unibet,2.30,2.08,10.3,,,,lost,4 assists
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-10 04:43,99.4,Keaton Mitchell Over 1.5 receptions (TAB '2+'),Player props,TAB,1.95,1.66,17.6,,,,lost,0 receptions
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-10 04:43,99.4,Omarion Hampton Over 17.5 rush attempts (Ladbrokes '18+'),Player props,Ladbrokes,2.55,2.25,13.4,,,,lost,16 carries
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-10 04:43,99.4,Mike Washington Under 9.5 rush attempts,Player props,Ladbrokes,1.80,1.48,22.0,,,,won,8 carries
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,,2026-12-10 08:41,95.4,Tre' Harris Under 35.5 receiving yards,Player props,TAB,1.95,1.59,22.6,,,,pending,
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-10 08:41,95.4,Quentin Johnston Under 25.5 receiving yards,Player props,TAB,1.95,1.70,14.9,,,,lost,136 yards
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-10 10:37,93.5,Keaton Mitchell Under 10.5 receiving yards,Player props,TAB,2.10,1.93,9.0,,,,won,
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-11 00:48,79.3,Omarion Hampton Under 7.5 receiving yards,Player props,Unibet,1.92,1.75,10.0,,,,won,7 yds
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-11 04:50,75.3,Tre Tucker Under 35.5,Player props,TAB,1.87,1.61,16.4,,,,lost,87 yards
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-12 00:47,55.3,Fernando Mendoza Under 29.5 pass attempts,Player props,Sportsbet,1.90,1.72,10.6,,,,lost,33 attempts
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-12 06:46,49.3,Tre' Harris Under 31.5 receiving yards,Player props,Unibet,1.93,1.78,8.2,,,,void,
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-12 08:48,47.3,David Njoku Under 20.5 receiving yards,Player props,TAB,2.00,1.82,9.8,,,,lost,24 yds
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-13 08:38,23.4,Justin Herbert Under 4.5 rush attempts,Player props,TAB,2.35,2.10,12.1,,,,lost,9 attempts
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-13 10:43,21.4,Jalen Nailor Under 10.5 receiving yards,Player props,TAB,1.85,1.67,10.7,,,,won,
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 04:55,3.2,Justin Herbert Under 29.5 pass attempts,Player props,Sportsbet,1.85,1.71,8.5,,,,won,26 attempts
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 04:55,3.2,Omarion Hampton Under 17.5 rush attempts,Player props,Unibet,2.00,1.85,8.4,,,,won,16 attempts
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 04:55,3.2,Ashton Jeanty Under 3.5 receptions,Player props,Unibet,1.98,1.81,9.2,,,,lost,4 receptions
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 04:55,3.2,Fernando Mendoza Under 30.5 pass attempts,Player props,Sportsbet,1.91,1.73,10.4,,,,lost,33 attempts
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 06:37,1.5,Mike Washington Under 8.5 rush attempts,Player props,TAB,1.95,1.79,9.1,,,,won,8 attempts
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 06:37,1.5,Omarion Hampton Under 8.5 receiving yards,Player props,Unibet,1.83,1.69,8.0,,,,won,
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 06:51,1.2,Ladd McConkey Under 65.5 receiving yards,Player props,TAB,1.90,1.63,16.8,,,,won,60 yds
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 07:25,0.7,Quentin Johnston Under 32.5 receiving yards,Player props,Unibet,1.87,1.65,13.1,,,,lost,136 yds
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 07:25,0.7,Quentin Johnston Under 2.5 receptions,Player props,TAB,2.05,1.69,21.2,,,,lost,5 catches
+2026-12-14 08:05,NFL,Los Angeles Chargers @ Las Vegas Raiders,"LAC 41, LV 18",2026-12-14 07:48,0.3,Quentin Johnston Under 20.5 longest reception,Player props,TAB,1.80,1.61,11.4,,,,lost,
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-09 04:49,123.6,George Kittle Under 3.5 receptions,Player props,Unibet,2.28,2.09,8.9,,,,won,3 receptions
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-09 04:49,123.6,Xavier Smith Under 8.5 receiving yards,Player props,Unibet,1.91,1.65,15.7,,,,lost,12 yards
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-09 08:42,119.7,Blake Corum Under 16.5 receiving yards,Player props,Unibet,1.92,1.76,9.0,,,,lost,18 yds
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-09 08:42,119.7,Matthew Stafford Under 32.5 pass attempts,Player props,Sportsbet,1.95,1.74,12.3,,,,lost,34 attempts
+2026-12-14 08:25,NFL,New York Giants @ Seattle Seahawks,"SEA 38, NYG 10",2026-12-09 13:42,114.7,AJ Barner Under 25.5 receiving yards,Player props,TAB,2.00,1.76,13.4,,,,won,
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-10 00:45,103.7,CJ Daniels Under 10.5 receiving yards,Player props,TAB,1.72,1.56,10.0,,,,lost,20 yds
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-10 08:41,95.7,Mike Evans Under 60.5 receiving yards,Player props,TAB,1.95,1.76,10.7,,,,won,18 yds
+2026-12-14 08:25,NFL,New York Giants @ Seattle Seahawks,"SEA 38, NYG 10",2026-12-10 08:41,95.7,Cam Skattebo Under 40.5 rushing yards,Player props,TAB,1.87,1.66,12.4,,,,lost,45 yds
+2026-12-14 08:25,NFL,New York Giants @ Seattle Seahawks,"SEA 38, NYG 10",2026-12-10 08:41,95.7,Sam Darnold Under 31.5 pass attempts,Player props,Unibet,1.88,1.70,10.3,,,,won,18 attempts
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-10 08:41,95.7,CJ Daniels Over 1.5 receptions (Unibet '2+'),Player props,Unibet,3.65,3.08,15.3,,,,lost,1 catch
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-10 10:37,93.8,Matthew Stafford Under 1.5 rush attempts,Player props,Sportsbet,1.96,1.77,10.8,,,,won,1 attempt
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"LAR 12, SF 27",2026-12-11 00:48,79.6,Max Klare Under 11.5 receiving yards,Player props,Unibet,1.92,1.68,13.1,,,,won,"11 yards, under the 11.5 line"
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-11 00:48,79.6,Kyren Williams Under 27.5 rushing yards,Player props,Unibet,1.85,1.71,10.4,,,,lost,35 yds
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-11 06:43,73.7,Christian McCaffrey Under 15.5 rush attempts,Player props,Unibet,2.02,1.87,8.1,,,,lost,16 attempts
+2026-12-14 08:25,NFL,New York Giants @ Seattle Seahawks,"SEA 38, NYG 10",2026-12-11 08:43,71.7,J.J. McCarthy Under 33.5 pass attempts,Player props,Sportsbet,1.89,1.73,9.3,,,,won,30 attempts
+2026-12-14 08:25,NFL,New York Giants @ Seattle Seahawks,"SEA 38, NYG 10",2026-12-12 06:46,49.6,J.J. McCarthy Under 205.5 passing yards,Player props,Unibet,1.79,1.65,8.4,,,,won,
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-12 06:46,49.6,Max Klare Under 12.5 receiving yards,Player props,Unibet,1.85,1.64,12.9,,,,won,
+2026-12-14 08:25,NFL,New York Giants @ Seattle Seahawks,"SEA 38, NYG 10",2026-12-12 12:42,43.7,Darnell Mooney Under 20.5 receiving yards,Player props,PointsBet,1.77,1.56,13.5,,,,won,0 yds
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-13 00:46,31.6,Xavier Smith Under 6.5 receiving yards,Player props,Unibet,1.90,1.76,8.1,,,,lost,12 yards
+2026-12-14 08:25,NFL,New York Giants @ Seattle Seahawks,"SEA 38, NYG 10",2026-12-13 04:55,27.5,AJ Barner Under 25.5,Other,TAB,1.90,,9.3,,,,won,10 yds
+2026-12-14 08:25,NFL,New York Giants @ Seattle Seahawks,"SEA 38, NYG 10",2026-12-13 10:46,21.6,Cam Skattebo Over 6.5 longest reception,Player props,TAB,2.05,1.67,22.8,,,,won,7 is over 6.5
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-14 04:55,3.5,Konata Mumpfield Under 50.5 receiving yards,Player props,PointsBet,2.00,1.82,9.9,,,,won,47 yds
+2026-12-14 08:25,NFL,New York Giants @ Seattle Seahawks,"SEA 38, NYG 10",2026-12-14 04:55,3.5,J.J. McCarthy Under 16.5 rushing yards,Player props,Unibet,1.79,1.65,8.2,,,,lost,35 yds
+2026-12-14 08:25,NFL,Los Angeles Rams @ San Francisco 49ers,"SF 27, LAR 12",2026-12-14 04:55,3.5,Deebo Samuel Under 30.5 receiving yards,Player props,Unibet,1.89,1.74,8.9,,,,lost,80 yards
+2026-12-14 11:00,NHL,Anaheim Ducks @ Toronto Maple Leafs,,2026-12-14 04:55,6.1,William Nylander Under 0.5 points (goals + assists),Player props,PointsBet,2.65,2.38,11.1,,,,pending,
+2026-12-14 11:00,NHL,Anaheim Ducks @ Toronto Maple Leafs,,2026-12-14 04:55,6.1,William Nylander Under 0.5 assists,Player props,PointsBet,1.87,1.69,10.6,,,,pending,
+2026-12-14 11:00,NHL,Anaheim Ducks @ Toronto Maple Leafs,,2026-12-14 08:42,2.3,Mikael Granlund Under 0.5 points (goals + assists),Player props,PointsBet,2.60,2.37,9.8,,,,pending,
+2026-12-14 12:00,NHL,Tampa Bay Lightning @ St. Louis Blues,,2026-12-14 04:55,7.1,Philip Broberg Under 0.5 assists,Player props,PointsBet,1.95,1.69,15.6,,,,pending,
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-09 00:42,131.6,Josh Allen Under 35.5 rushing yards,Player props,TAB,1.80,1.64,9.6,,,,lost,49 yds
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-11 00:48,83.5,Keon Coleman Under 17.5 receiving yards,Player props,Ladbrokes,1.88,1.67,12.9,,,,won,15 yds
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-11 00:48,83.5,Ty Johnson Under 25.5 rushing + receiving yards,Player props,PointsBet,1.77,1.62,9.3,,,,won,1 yd
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-11 04:50,79.5,Keon Coleman Over 10.5,Player props,TAB,1.90,1.70,12.0,,,,won,15 yards
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-12 00:47,59.5,Savion Williams Under 15.5 receiving yards,Player props,PointsBet,1.80,1.62,11.2,,,,lost,34 yds
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-12 06:46,53.6,Christian Watson Under 78.5 receiving yards,Player props,Unibet,1.88,1.73,8.4,,,,won,48 yds
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-12 06:46,53.6,Josh Allen Under 6.5 rush attempts,Player props,Unibet,2.12,1.96,8.4,,,,lost,10 attempts
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,,2026-12-12 06:46,53.6,Kaleb Johnson Under 5.5 rushing yards,Player props,TAB,2.25,2.04,10.1,,,,pending,
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-12 06:46,53.6,Christian Watson Under 4.5 receptions,Player props,Unibet,2.08,1.91,9.2,,,,lost,6 catches
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-12 06:46,53.6,Josh Jacobs Under 20.5 receiving yards,Player props,Unibet,1.88,1.72,9.5,,,,won,15 yds
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-13 04:55,31.4,Keon Coleman Under 16.5,Other,Sportsbet,1.88,,9.3,,,,won,15 yds
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-13 08:38,27.7,Keon Coleman Under 16.5 receiving yards,Player props,Sportsbet,1.88,1.74,8.1,,,,won,"15 yards, under the 16.5 line"
+2026-12-14 12:20,NFL,Buffalo Bills @ Green Bay Packers,"BUF 40, GB 37",2026-12-14 04:55,7.4,Josh Allen Under 6.5 rush attempts,Player props,TAB,2.15,1.98,8.5,,,,lost,10 attempts
+2026-12-15 06:00,NHL,Buffalo Sabres @ Ottawa Senators,,2026-12-15 04:41,1.3,Owen Power Over 0.5 assists (Ladbrokes '1+'),Player props,Ladbrokes,3.40,3.02,12.7,,,,pending,
+2026-12-15 06:00,NHL,Buffalo Sabres @ Ottawa Senators,,2026-12-15 04:51,1.1,Drake Batherson Under 0.5 points (goals + assists),Player props,PointsBet,2.65,2.43,9.1,,,9.1,pending,
+2026-12-15 06:00,NHL,Buffalo Sabres @ Ottawa Senators,,2026-12-15 04:51,1.1,Jack Quinn Under 0.5 points (goals + assists),Player props,PointsBet,2.50,2.24,11.8,,,10.6,pending,
+2026-12-15 06:00,NHL,Buffalo Sabres @ Ottawa Senators,,2026-12-15 04:51,1.1,Drake Batherson Under 0.5 assists,Player props,PointsBet,1.87,1.68,11.3,,,11.3,pending,
+2026-12-15 06:00,NHL,Buffalo Sabres @ Ottawa Senators,,2026-12-15 04:51,1.1,Jack Quinn Under 0.5 assists,Player props,PointsBet,1.87,1.65,13.4,,,13.4,pending,
+2026-12-15 11:00,NBA,Toronto Raptors @ Charlotte Hornets,,2026-12-15 08:43,2.3,Collin Murray-Boyles Under 10.5 points,Player props,Ladbrokes,1.82,1.64,10.9,,,,pending,
+2026-12-15 11:30,NHL,Edmonton Oilers @ Montreal Canadiens,,2026-12-15 04:41,6.8,Juraj Slafkovsky Under 0.5 points (goals + assists),Player props,PointsBet,2.45,2.15,13.8,,,,pending,
+2026-12-15 11:30,NHL,Edmonton Oilers @ Montreal Canadiens,,2026-12-15 04:41,6.8,Juraj Slafkovsky Under 0.5 assists,Player props,PointsBet,1.87,1.66,12.7,,,,pending,
+2026-12-15 11:30,NHL,Edmonton Oilers @ Montreal Canadiens,,2026-12-15 08:43,2.8,Edmonton Oilers -1.5,Game lines,Betfair,3.40,3.17,7.0,,,,pending,
+2026-12-15 12:00,NBA,Miami Heat @ Chicago Bulls,,2026-12-15 10:43,1.3,Norman Powell Over 19.5 points + rebounds,Player props,Sportsbet,1.87,1.63,14.9,,,,pending,
+2026-12-15 12:00,NBA,Miami Heat @ Chicago Bulls,,2026-12-15 10:43,1.3,Norman Powell Over 17.5 points,Player props,Unibet,1.95,1.73,12.5,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-09 08:42,147.5,Germie Bernard Under 25.5 receiving yards,Player props,TAB,1.80,1.57,14.6,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-09 13:42,142.5,Trevor Lawrence Over 34.5 pass attempts (Unibet '35+'),Player props,Unibet,3.30,2.78,18.6,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-11 08:43,99.5,Mason Rudolph Under 31.5 pass attempts,Player props,Sportsbet,1.83,1.64,11.4,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-11 08:43,99.5,Michael Pittman Over 1.5 receptions (TAB '2+'),Player props,TAB,2.45,2.17,13.1,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-11 08:43,99.5,Mason Rudolph Under 5.5 rushing yards,Player props,TAB,2.15,1.80,19.4,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-11 10:43,97.5,Rico Dowdle Over 25.5 rushing yards,Player props,TAB,2.00,1.78,12.3,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-12 08:48,75.4,Trevor Lawrence Under 33.5 pass attempts,Player props,Sportsbet,1.89,1.73,9.4,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-13 04:55,55.3,Trevor Lawrence Under 33.5,Other,Sportsbet,1.88,,8.5,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-13 04:55,55.3,Darnell Washington Under 15.5,Other,PointsBet,1.74,,8.7,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-13 08:38,51.6,Nate Boerkircher Over 9.5 receiving yards (TAB '10+'),Player props,TAB,2.30,1.97,16.6,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-13 08:38,51.6,Josh Cameron Over 29.5 receiving yards (TAB '30+'),Player props,TAB,2.00,1.73,15.6,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-13 08:38,51.6,Michael Pittman Under 15.5 receiving yards,Player props,PointsBet,1.77,1.62,9.0,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-14 12:42,23.6,Jaylen Warren Under 15.5 rush attempts,Player props,TAB,1.95,1.79,8.8,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-14 12:42,23.6,Jaylen Warren Under 2.5 receptions,Player props,TAB,2.20,1.98,11.0,,,,pending,
+2026-12-15 12:15,NFL,Pittsburgh Steelers @ Jacksonville Jaguars,,2026-12-15 00:41,11.6,Mason Rudolph Under 30.5 pass attempts,Player props,Ladbrokes,1.88,1.74,8.2,,,,pending,
+2026-12-15 12:30,NBA,New York Knicks @ Houston Rockets,,2026-12-15 10:43,1.8,OG Anunoby Under 4.5 rebounds,Player props,PointsBet,2.20,1.98,11.1,,,,pending,
+2026-12-15 14:00,NBA,New Orleans Pelicans @ Los Angeles Lakers,,2026-12-15 00:41,13.3,Zion Williamson Under 3.5 assists,Player props,Ladbrokes,2.10,1.86,13.0,,,12.5,pending,
+2026-12-15 14:00,NHL,Vancouver Canucks @ San Jose Sharks,,2026-12-15 06:40,7.3,Ivar Stenberg Under 0.5 assists,Player props,PointsBet,2.10,1.79,17.1,1.74,dropped,18.3,pending,
+2026-12-15 14:00,NHL,Vancouver Canucks @ San Jose Sharks,,2026-12-15 08:43,5.3,Luca Cagnoni Under 0.5 points (goals + assists),Player props,PointsBet,2.00,1.85,8.2,1.90,dropped,8.2,pending,
+2026-12-16 11:30,NHL,Los Angeles Kings @ Detroit Red Wings,,2026-12-15 08:43,26.8,Los Angeles Kings -1.5,Game lines,TAB,3.30,3.11,6.1,,,,pending,
