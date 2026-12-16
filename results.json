@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-12-16T10:20:45Z",
- "updated": "Updated Wed, 16 Dec, 8:50 pm Sydney time.",
+ "generated_utc": "2026-12-16T22:20:59Z",
+ "updated": "Updated Thu, 17 Dec, 8:48 am Sydney time.",
  "rows": [
   {
    "date": "Wed, 16 Dec",
@@ -855,6 +855,24 @@
    "date": "Mon, 14 Dec",
    "league": "NHL",
    "game": "Anaheim Ducks @ Toronto Maple Leafs",
+   "alert": "William Nylander Under 0.5 points (goals + assists)",
+   "book": "PointsBet",
+   "price": "2.65",
+   "us": "2.38",
+   "gap": "+11.1%",
+   "final": "ANA 4, TOR 3",
+   "result": "won",
+   "t": "2026-12-14T00:00:00Z",
+   "id": "usau-2026-12-14-nhl-091a7b0760",
+   "k": "prop",
+   "m": "same",
+   "w": "neutral",
+   "h": 6.1
+  },
+  {
+   "date": "Mon, 14 Dec",
+   "league": "NHL",
+   "game": "Anaheim Ducks @ Toronto Maple Leafs",
    "alert": "Mikael Granlund Under 0.5 points (goals + assists)",
    "book": "PointsBet",
    "price": "2.60",
@@ -868,6 +886,24 @@
    "m": "same",
    "w": "neutral",
    "h": 2.3
+  },
+  {
+   "date": "Mon, 14 Dec",
+   "league": "NHL",
+   "game": "Anaheim Ducks @ Toronto Maple Leafs",
+   "alert": "William Nylander Under 0.5 assists",
+   "book": "PointsBet",
+   "price": "1.87",
+   "us": "1.69",
+   "gap": "+10.6%",
+   "final": "ANA 4, TOR 3",
+   "result": "won",
+   "t": "2026-12-14T00:00:00Z",
+   "id": "usau-2026-12-14-nhl-eb05a87d2a",
+   "k": "prop",
+   "m": "same",
+   "w": "neutral",
+   "h": 6.1
   },
   {
    "date": "Mon, 14 Dec",
@@ -1405,6 +1441,24 @@
    "m": "same",
    "w": "neutral",
    "h": 99.4
+  },
+  {
+   "date": "Mon, 14 Dec",
+   "league": "NFL",
+   "game": "Los Angeles Chargers @ Las Vegas Raiders",
+   "alert": "Tre' Harris Under 35.5 receiving yards",
+   "book": "TAB",
+   "price": "1.95",
+   "us": "1.59",
+   "gap": "+22.6%",
+   "final": "LAC 41, LV 18",
+   "result": "void",
+   "t": "2026-12-13T21:05:00Z",
+   "id": "usau-2026-12-14-nfl-5068667515",
+   "k": "prop",
+   "m": "est",
+   "w": "nothing",
+   "h": 95.4
   },
   {
    "date": "Mon, 14 Dec",
@@ -3005,6 +3059,24 @@
    "m": "est",
    "w": "nothing",
    "h": 52.2
+  },
+  {
+   "date": "Mon, 14 Dec",
+   "league": "NFL",
+   "game": "New Orleans Saints @ Carolina Panthers",
+   "alert": "John Metchie Under 10.5 receiving yards",
+   "book": "TAB",
+   "price": "2.00",
+   "us": "1.71",
+   "gap": "+16.8%",
+   "final": "CAR 52, NO 35",
+   "result": "won",
+   "t": "2026-12-13T18:00:00Z",
+   "id": "usau-2026-12-14-nfl-0aff6f8715",
+   "k": "prop",
+   "m": "est",
+   "w": "against",
+   "h": 68.3
   },
   {
    "date": "Mon, 14 Dec",
@@ -49774,7 +49846,7 @@
   "clvAvg": 9.1,
   "gapAvg": 12.1,
   "gapMedian": 10.6,
-  "gapN": 2822,
+  "gapN": 2836,
   "perDay": 41,
   "perDayDays": 7,
   "perDayLow": 17,
@@ -53956,14 +54028,41 @@
    "avgU": 0.213
   },
   "runs": {
-   "checks": 1118,
-   "total": 4566065,
-   "full": 463,
+   "checks": 1121,
+   "total": 4573821,
+   "full": 466,
    "pre": 648,
-   "day": 24635,
+   "day": 13546,
    "since": "2026-10-11T21:19:42Z",
-   "to": "2026-12-16T09:50:51Z",
+   "to": "2026-12-16T21:48:36Z",
    "recent": [
+    {
+     "t": "2026-12-16T19:25:00Z",
+     "type": "full",
+     "games": 66,
+     "prices": 3418,
+     "books": 7,
+     "sent": 9,
+     "kept": 19
+    },
+    {
+     "t": "2026-12-16T17:26:00Z",
+     "type": "full",
+     "games": 38,
+     "prices": 592,
+     "books": 7,
+     "sent": 1,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-16T13:26:00Z",
+     "type": "full",
+     "games": 66,
+     "prices": 3746,
+     "books": 0,
+     "sent": 4,
+     "kept": 5
+    },
     {
      "t": "2026-12-16T01:26:12Z",
      "type": "full",
@@ -54026,33 +54125,6 @@
      "books": 0,
      "sent": null,
      "kept": null
-    },
-    {
-     "t": "2026-12-15T13:26:00Z",
-     "type": "full",
-     "games": 104,
-     "prices": 12843,
-     "books": 0,
-     "sent": 11,
-     "kept": 1
-    },
-    {
-     "t": "2026-12-15T02:43:55Z",
-     "type": "pregame",
-     "games": 4,
-     "prices": 90,
-     "books": 1,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-15T01:48:00Z",
-     "type": "pregame",
-     "games": 10,
-     "prices": 1030,
-     "books": 7,
-     "sent": 0,
-     "kept": 1
     }
    ]
   }
