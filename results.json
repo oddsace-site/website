@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-12-16T22:20:59Z",
- "updated": "Updated Thu, 17 Dec, 8:48 am Sydney time.",
+ "generated_utc": "2026-12-17T10:20:41Z",
+ "updated": "Updated Thu, 17 Dec, 8:48 pm Sydney time.",
  "rows": [
   {
    "date": "Wed, 16 Dec",
@@ -3261,6 +3261,24 @@
   {
    "date": "Mon, 14 Dec",
    "league": "NFL",
+   "game": "New Orleans Saints @ Carolina Panthers",
+   "alert": "Noah Fant Over 9.5 longest reception (TAB '10+')",
+   "book": "TAB",
+   "price": "2.25",
+   "us": "2.00",
+   "gap": "+12.5%",
+   "final": "CAR 52, NO 35",
+   "result": "lost",
+   "t": "2026-12-13T18:00:00Z",
+   "id": "usau-2026-12-14-nfl-ff612c308d",
+   "k": "prop",
+   "m": "same",
+   "w": "nothing",
+   "h": 20.4
+  },
+  {
+   "date": "Mon, 14 Dec",
+   "league": "NFL",
    "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
    "alert": "Justice Hill Under 20.5 receiving yards",
    "book": "TAB",
@@ -4084,6 +4102,21 @@
    "result": "won",
    "t": "2026-12-13T18:00:00+00:00",
    "id": "usau-2026-12-13-nfl-2db37fc5",
+   "h": 24.1
+  },
+  {
+   "date": "Mon, 14 Dec",
+   "league": "NFL",
+   "game": "New Orleans Saints @ Carolina Panthers",
+   "alert": "Noah Fant Under 15.5",
+   "book": "PointsBet",
+   "price": "1.74",
+   "us": "",
+   "gap": "+9.0%",
+   "final": "CAR 52, NO 35",
+   "result": "won",
+   "t": "2026-12-13T18:00:00+00:00",
+   "id": "usau-2026-12-13-nfl-5070c778",
    "h": 24.1
   },
   {
@@ -49846,7 +49879,7 @@
   "clvAvg": 9.1,
   "gapAvg": 12.1,
   "gapMedian": 10.6,
-  "gapN": 2836,
+  "gapN": 2853,
   "perDay": 41,
   "perDayDays": 7,
   "perDayLow": 17,
@@ -54028,14 +54061,50 @@
    "avgU": 0.213
   },
   "runs": {
-   "checks": 1121,
-   "total": 4573821,
-   "full": 466,
-   "pre": 648,
-   "day": 13546,
+   "checks": 1125,
+   "total": 4579739,
+   "full": 468,
+   "pre": 650,
+   "day": 13674,
    "since": "2026-10-11T21:19:42Z",
-   "to": "2026-12-16T21:48:36Z",
+   "to": "2026-12-17T09:48:39Z",
    "recent": [
+    {
+     "t": "2026-12-17T01:26:00Z",
+     "type": "full",
+     "games": 65,
+     "prices": 3302,
+     "books": 0,
+     "sent": 6,
+     "kept": 23
+    },
+    {
+     "t": "2026-12-16T23:44:00Z",
+     "type": "pregame",
+     "games": 1,
+     "prices": 30,
+     "books": 6,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-16T23:30:00Z",
+     "type": "full",
+     "games": 66,
+     "prices": 2554,
+     "books": 0,
+     "sent": 11,
+     "kept": 16
+    },
+    {
+     "t": "2026-12-16T22:43:00Z",
+     "type": "pregame",
+     "games": 1,
+     "prices": 32,
+     "books": 7,
+     "sent": 0,
+     "kept": 0
+    },
     {
      "t": "2026-12-16T19:25:00Z",
      "type": "full",
@@ -54089,42 +54158,6 @@
      "books": 4,
      "sent": 4,
      "kept": 0
-    },
-    {
-     "t": "2026-12-15T21:45:00Z",
-     "type": "pregame",
-     "games": 1,
-     "prices": 62,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-15T21:28:00Z",
-     "type": "full",
-     "games": 68,
-     "prices": 2050,
-     "books": 4,
-     "sent": 2,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-15T20:42:24Z",
-     "type": "pregame",
-     "games": 1,
-     "prices": 70,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-15T17:26:00Z",
-     "type": "",
-     "games": 56,
-     "prices": 3820,
-     "books": 0,
-     "sent": null,
-     "kept": null
     }
    ]
   }
