@@ -1,8 +1,97 @@
 {
  "v": 1,
- "generated_utc": "2026-12-18T10:20:56Z",
- "updated": "Updated Fri, 18 Dec, 8:48 pm Sydney time.",
+ "generated_utc": "2026-12-18T22:20:43Z",
+ "updated": "Updated Sat, 19 Dec, 8:48 am Sydney time.",
  "rows": [
+  {
+   "date": "Fri, 18 Dec",
+   "league": "NFL",
+   "game": "San Francisco 49ers @ Los Angeles Chargers",
+   "alert": "Deebo Samuel Under 40.5 receiving yards",
+   "book": "TAB",
+   "price": "1.95",
+   "us": "1.74",
+   "gap": "+11.9%",
+   "final": "SF 31, LAC 21",
+   "result": "lost",
+   "t": "2026-12-18T01:15:00Z",
+   "id": "usau-2026-12-18-nfl-1aff34d58e",
+   "k": "prop",
+   "m": "est",
+   "w": "neutral",
+   "h": 49.7
+  },
+  {
+   "date": "Fri, 18 Dec",
+   "league": "NFL",
+   "game": "San Francisco 49ers @ Los Angeles Chargers",
+   "alert": "Under 49.5",
+   "book": "Betfair",
+   "price": "2.13",
+   "us": "2.01",
+   "gap": "+5.9%",
+   "final": "SF 31, LAC 21",
+   "result": "lost",
+   "t": "2026-12-18T01:15:00Z",
+   "id": "usau-2026-12-18-nfl-30975f2d5a",
+   "k": "line",
+   "m": "same",
+   "h": 51.7
+  },
+  {
+   "date": "Fri, 18 Dec",
+   "league": "NFL",
+   "game": "San Francisco 49ers @ Los Angeles Chargers",
+   "alert": "Quentin Johnston Under 40.5 receiving yards",
+   "book": "Sportsbet",
+   "price": "1.88",
+   "us": "1.63",
+   "gap": "+15.1%",
+   "final": "SF 31, LAC 21",
+   "result": "lost",
+   "t": "2026-12-18T01:15:00Z",
+   "id": "usau-2026-12-18-nfl-3ae26c9708",
+   "k": "prop",
+   "m": "est",
+   "w": "neutral",
+   "h": 23.5
+  },
+  {
+   "date": "Fri, 18 Dec",
+   "league": "NFL",
+   "game": "San Francisco 49ers @ Los Angeles Chargers",
+   "alert": "Keenan Allen Under 33.5 receiving yards",
+   "book": "Unibet",
+   "price": "1.88",
+   "us": "1.68",
+   "gap": "+12.2%",
+   "final": "SF 31, LAC 21",
+   "result": "won",
+   "t": "2026-12-18T01:15:00Z",
+   "id": "usau-2026-12-18-nfl-dc0b5ff5bc",
+   "k": "prop",
+   "m": "est",
+   "w": "neutral",
+   "h": 53.6
+  },
+  {
+   "date": "Fri, 18 Dec",
+   "league": "NFL",
+   "game": "San Francisco 49ers @ Los Angeles Chargers",
+   "alert": "Omarion Hampton Under 8.5 receiving yards",
+   "book": "Unibet",
+   "price": "1.93",
+   "us": "1.77",
+   "gap": "+8.9%",
+   "final": "SF 31, LAC 21",
+   "result": "lost",
+   "t": "2026-12-18T01:15:00Z",
+   "id": "usau-2026-12-18-nfl-e3f78cb1cb",
+   "k": "prop",
+   "m": "est",
+   "w": "neutral",
+   "h": 35.6
+  },
   {
    "date": "Wed, 16 Dec",
    "league": "NHL",
@@ -49880,10 +49969,10 @@
   "gapAvg": 12.1,
   "gapMedian": 10.6,
   "gapN": 2853,
-  "perDay": 39,
+  "perDay": 29,
   "perDayDays": 7,
-  "perDayLow": 17,
-  "perDayHigh": 74,
+  "perDayLow": 0,
+  "perDayHigh": 51,
   "clvBy": {
    "usau-2026-09-30-mlb-bb776eb0c5": 5.45,
    "usau-2026-09-30-mlb-bf2a576bab": 13.21,
@@ -51965,13 +52054,13 @@
   "latest": [
    {
     "kind": "gap",
-    "id": "usau-2026-12-16-ncaaf-748345e909",
-    "sent": "2026-12-15T19:40:58Z",
-    "posted": "2026-12-15T19:41:30Z",
-    "text": "Kennesaw State @ Tulsa - total Under 53.5, Betfair 2.15 after commission, US market 2.00, price gap +7.3%",
-    "result": "won",
-    "final": "TULSA 29, KENNESAW STATE 23",
-    "clv": 7.34
+    "id": "usau-2026-12-18-nfl-3ae26c9708",
+    "sent": "2026-12-17T01:44:10Z",
+    "posted": "2026-12-17T01:44:00Z",
+    "text": "Quentin Johnston Under 40.5 receiving yards @ Sportsbet 1.88, gap +15.1% (post queued 12:45pm Sydney 17 Dec)",
+    "result": "lost",
+    "final": "SF 31, LAC 21",
+    "clv": null
    }
   ],
   "closeP": {
@@ -54061,14 +54150,32 @@
    "avgU": 0.213
   },
   "runs": {
-   "checks": 1127,
-   "total": 4580739,
-   "full": 469,
+   "checks": 1129,
+   "total": 4580741,
+   "full": 471,
    "pre": 650,
-   "day": 1000,
+   "day": 2,
    "since": "2026-10-11T21:19:42Z",
-   "to": "2026-12-18T09:48:25Z",
+   "to": "2026-12-18T21:48:26Z",
    "recent": [
+    {
+     "t": "2026-12-18T21:25:00Z",
+     "type": "full",
+     "games": 1,
+     "prices": 2,
+     "books": 6,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-18T17:26:30Z",
+     "type": "full",
+     "games": 0,
+     "prices": 0,
+     "books": 0,
+     "sent": 0,
+     "kept": 0
+    },
     {
      "t": "2026-12-18T01:36:00Z",
      "type": "",
@@ -54140,24 +54247,6 @@
      "books": 7,
      "sent": 1,
      "kept": 0
-    },
-    {
-     "t": "2026-12-16T13:26:00Z",
-     "type": "full",
-     "games": 66,
-     "prices": 3746,
-     "books": 0,
-     "sent": 4,
-     "kept": 5
-    },
-    {
-     "t": "2026-12-16T01:26:12Z",
-     "type": "full",
-     "games": 67,
-     "prices": 3906,
-     "books": 0,
-     "sent": 5,
-     "kept": 9
     }
    ]
   }
