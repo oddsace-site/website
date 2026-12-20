@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-12-20T10:21:04Z",
- "updated": "Updated Sun, 20 Dec, 8:50 pm Sydney time.",
+ "generated_utc": "2026-12-20T22:20:52Z",
+ "updated": "Updated Mon, 21 Dec, 8:48 am Sydney time.",
  "rows": [
   {
    "date": "Sun, 20 Dec",
@@ -50201,10 +50201,10 @@
   "gapAvg": 12.1,
   "gapMedian": 10.6,
   "gapN": 2853,
-  "perDay": 24,
+  "perDay": 16,
   "perDayDays": 7,
   "perDayLow": 0,
-  "perDayHigh": 51,
+  "perDayHigh": 34,
   "clvBy": {
    "usau-2026-09-30-mlb-bb776eb0c5": 5.45,
    "usau-2026-09-30-mlb-bf2a576bab": 13.21,
@@ -54382,14 +54382,41 @@
    "avgU": 0.213
   },
   "runs": {
-   "checks": 1138,
-   "total": 4581377,
-   "full": 477,
+   "checks": 1141,
+   "total": 4581449,
+   "full": 480,
    "pre": 653,
-   "day": 590,
+   "day": 102,
    "since": "2026-10-11T21:19:42Z",
-   "to": "2026-12-20T09:50:22Z",
+   "to": "2026-12-20T21:48:44Z",
    "recent": [
+    {
+     "t": "2026-12-20T21:26:00Z",
+     "type": "full",
+     "games": 4,
+     "prices": 24,
+     "books": 7,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-20T17:25:00Z",
+     "type": "full",
+     "games": 4,
+     "prices": 24,
+     "books": 0,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-20T13:35:05Z",
+     "type": "full",
+     "games": 4,
+     "prices": 24,
+     "books": 7,
+     "sent": 0,
+     "kept": 0
+    },
     {
      "t": "2026-12-20T01:26:15Z",
      "type": "full",
@@ -54450,33 +54477,6 @@
      "games": 2,
      "prices": 128,
      "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-19T15:44:00Z",
-     "type": "pregame",
-     "games": 1,
-     "prices": 46,
-     "books": 5,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-19T01:34:00Z",
-     "type": "full",
-     "games": 2,
-     "prices": 46,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-18T21:25:00Z",
-     "type": "full",
-     "games": 1,
-     "prices": 2,
-     "books": 6,
      "sent": 0,
      "kept": 0
     }
