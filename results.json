@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-12-21T10:20:45Z",
- "updated": "Updated Mon, 21 Dec, 8:48 pm Sydney time.",
+ "generated_utc": "2026-12-21T22:20:52Z",
+ "updated": "Updated Tue, 22 Dec, 8:48 am Sydney time.",
  "rows": [
   {
    "date": "Mon, 21 Dec",
@@ -45477,24 +45477,6 @@
   },
   {
    "date": "Tue, 6 Oct",
-   "league": "NFL",
-   "game": "Atlanta Falcons @ New Orleans Saints",
-   "alert": "Oscar Delp (anytime touchdown)",
-   "book": "TAB",
-   "price": "10.00",
-   "us": "8.63",
-   "gap": "+15.9%",
-   "final": "ATL 45, NO 24",
-   "result": "lost",
-   "t": "2026-10-06T00:15:00Z",
-   "id": "usau-2026-10-06-nfl-f941f749f9",
-   "k": "scorer",
-   "m": "yes",
-   "w": "neutral",
-   "h": 0.7
-  },
-  {
-   "date": "Tue, 6 Oct",
    "league": "NHL",
    "game": "San Jose Sharks @ Dallas Stars",
    "alert": "Colin Blackwell (anytime goal)",
@@ -50917,10 +50899,10 @@
   }
  ],
  "speed": {
-  "tracked": 411,
+  "tracked": 409,
   "median": 175,
   "longest": 710,
-  "at30": 0.799,
+  "at30": 0.798,
   "closes": 1489,
   "dropped": 1062,
   "clvClosed": 2076,
@@ -50928,8 +50910,8 @@
   "clvAvg": 9.1,
   "gapAvg": 12.1,
   "gapMedian": 10.6,
-  "gapN": 2853,
-  "perDay": 16,
+  "gapN": 2852,
+  "perDay": 12,
   "perDayDays": 7,
   "perDayLow": 0,
   "perDayHigh": 34,
@@ -55110,14 +55092,59 @@
    "avgU": 0.213
   },
   "runs": {
-   "checks": 1143,
-   "total": 4581517,
-   "full": 482,
-   "pre": 653,
-   "day": 140,
+   "checks": 1148,
+   "total": 4582397,
+   "full": 485,
+   "pre": 655,
+   "day": 948,
    "since": "2026-10-11T21:19:42Z",
-   "to": "2026-12-21T09:48:29Z",
+   "to": "2026-12-21T21:48:12Z",
    "recent": [
+    {
+     "t": "2026-12-21T21:43:58Z",
+     "type": "pregame",
+     "games": 1,
+     "prices": 120,
+     "books": 6,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-21T20:42:49Z",
+     "type": "pregame",
+     "games": 1,
+     "prices": 120,
+     "books": 6,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-21T19:26:02Z",
+     "type": "full",
+     "games": 7,
+     "prices": 278,
+     "books": 6,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-21T17:26:17Z",
+     "type": "full",
+     "games": 7,
+     "prices": 236,
+     "books": 6,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-21T13:26:10Z",
+     "type": "full",
+     "games": 7,
+     "prices": 126,
+     "books": 5,
+     "sent": 0,
+     "kept": 0
+    },
     {
      "t": "2026-12-21T01:26:23Z",
      "type": "full",
@@ -55159,51 +55186,6 @@
      "type": "full",
      "games": 4,
      "prices": 24,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-20T01:26:15Z",
-     "type": "full",
-     "games": 3,
-     "prices": 18,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-19T23:26:04Z",
-     "type": "full",
-     "games": 2,
-     "prices": 12,
-     "books": 4,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-19T21:25:53Z",
-     "type": "full",
-     "games": 2,
-     "prices": 12,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-19T19:45:05Z",
-     "type": "pregame",
-     "games": 1,
-     "prices": 122,
-     "books": 6,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-19T19:26:13Z",
-     "type": "full",
-     "games": 2,
-     "prices": 128,
      "books": 7,
      "sent": 0,
      "kept": 0
