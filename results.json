@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-12-24T10:20:47Z",
- "updated": "Updated Thu, 24 Dec, 8:47 pm Sydney time.",
+ "generated_utc": "2026-12-24T22:21:01Z",
+ "updated": "Updated Fri, 25 Dec, 8:48 am Sydney time.",
  "rows": [
   {
    "date": "Wed, 23 Dec",
@@ -51036,10 +51036,10 @@
   "gapAvg": 12.1,
   "gapMedian": 10.6,
   "gapN": 2853,
-  "perDay": 4,
+  "perDay": 0,
   "perDayDays": 7,
   "perDayLow": 0,
-  "perDayHigh": 31,
+  "perDayHigh": 0,
   "clvBy": {
    "usau-2026-09-30-mlb-bb776eb0c5": 5.45,
    "usau-2026-09-30-mlb-bf2a576bab": 13.21,
@@ -55217,14 +55217,41 @@
    "avgU": 0.213
   },
   "runs": {
-   "checks": 1165,
-   "total": 4583933,
-   "full": 499,
+   "checks": 1168,
+   "total": 4584297,
+   "full": 502,
    "pre": 658,
-   "day": 600,
+   "day": 564,
    "since": "2026-10-11T21:19:42Z",
-   "to": "2026-12-24T09:47:57Z",
+   "to": "2026-12-24T21:48:10Z",
    "recent": [
+    {
+     "t": "2026-12-24T21:26:00Z",
+     "type": "full",
+     "games": 8,
+     "prices": 142,
+     "books": 5,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-24T19:26:00Z",
+     "type": "full",
+     "games": 8,
+     "prices": 124,
+     "books": 7,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-24T13:26:00Z",
+     "type": "full",
+     "games": 8,
+     "prices": 98,
+     "books": 5,
+     "sent": 0,
+     "kept": 0
+    },
     {
      "t": "2026-12-24T01:26:33Z",
      "type": "full",
@@ -55284,33 +55311,6 @@
      "type": "full",
      "games": 8,
      "prices": 100,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-22T23:25:00Z",
-     "type": "full",
-     "games": 8,
-     "prices": 76,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-22T21:25:42Z",
-     "type": "full",
-     "games": 8,
-     "prices": 76,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-22T19:26:20Z",
-     "type": "full",
-     "games": 8,
-     "prices": 76,
      "books": 7,
      "sent": 0,
      "kept": 0
