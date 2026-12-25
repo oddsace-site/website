@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-12-24T22:21:01Z",
- "updated": "Updated Fri, 25 Dec, 8:48 am Sydney time.",
+ "generated_utc": "2026-12-25T10:20:58Z",
+ "updated": "Updated Fri, 25 Dec, 8:48 pm Sydney time.",
  "rows": [
   {
    "date": "Wed, 23 Dec",
@@ -55217,14 +55217,32 @@
    "avgU": 0.213
   },
   "runs": {
-   "checks": 1168,
-   "total": 4584297,
-   "full": 502,
+   "checks": 1170,
+   "total": 4584611,
+   "full": 504,
    "pre": 658,
-   "day": 564,
+   "day": 678,
    "since": "2026-10-11T21:19:42Z",
-   "to": "2026-12-24T21:48:10Z",
+   "to": "2026-12-25T09:48:11Z",
    "recent": [
+    {
+     "t": "2026-12-25T01:26:04Z",
+     "type": "full",
+     "games": 7,
+     "prices": 166,
+     "books": 7,
+     "sent": 0,
+     "kept": 0
+    },
+    {
+     "t": "2026-12-24T23:26:00Z",
+     "type": "full",
+     "games": 8,
+     "prices": 148,
+     "books": 7,
+     "sent": 0,
+     "kept": 0
+    },
     {
      "t": "2026-12-24T21:26:00Z",
      "type": "full",
@@ -55290,24 +55308,6 @@
     },
     {
      "t": "2026-12-23T17:26:00Z",
-     "type": "full",
-     "games": 8,
-     "prices": 100,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-23T13:26:00Z",
-     "type": "full",
-     "games": 8,
-     "prices": 100,
-     "books": 7,
-     "sent": 0,
-     "kept": 0
-    },
-    {
-     "t": "2026-12-23T01:26:04Z",
      "type": "full",
      "games": 8,
      "prices": 100,
