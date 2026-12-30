@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2026-12-30T10:20:59Z",
- "updated": "Updated Wed, 30 Dec, 8:48 pm Sydney time.",
+ "generated_utc": "2026-12-30T22:20:49Z",
+ "updated": "Updated Thu, 31 Dec, 2:48 am Sydney time.",
  "rows": [
   {
    "date": "Wed, 23 Dec",
@@ -51036,10 +51036,10 @@
   "gapAvg": 12.1,
   "gapMedian": 10.6,
   "gapN": 2865,
-  "perDay": 0,
+  "perDay": 2,
   "perDayDays": 7,
   "perDayLow": 0,
-  "perDayHigh": 0,
+  "perDayHigh": 12,
   "clvBy": {
    "usau-2026-09-30-mlb-bb776eb0c5": 5.45,
    "usau-2026-09-30-mlb-bf2a576bab": 13.21,
