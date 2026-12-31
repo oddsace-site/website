@@ -1,0 +1,93 @@
+{
+  "captured_at_utc": "2026-12-31T20:50:36.204Z",
+  "captured_at_sydney": "01/01/2027, 07:50 AEDT",
+  "since_utc": "2026-11-30T20:51:12.244Z",
+  "site_commit": "6f933cfb8e069c38d253cb9539a64d145cdd733b",
+  "site_index_sha256": "1b4b072f0f733db7fd511ab60b7e19325d6c922e8796c9e4e4c26c562d845a8e",
+  "results_json_sha256": "a4cdbfefad676cc72a9640893898e07c37cb6aca6b5861a73f6386e64fa213c4",
+  "versions_published": 1,
+  "files": [
+    {
+      "page": "home",
+      "url": "https://oddsaceaustralia.com/",
+      "title": "Odds Ace Australia | US sports price alerts for Aussie punters",
+      "file": "home.pdf",
+      "bytes": 660754,
+      "pages": 6
+    },
+    {
+      "page": "terms",
+      "url": "https://oddsaceaustralia.com/#terms",
+      "title": "Terms of Service · Odds Ace Australia",
+      "file": "terms.pdf",
+      "bytes": 214632,
+      "pages": 4
+    },
+    {
+      "page": "privacy",
+      "url": "https://oddsaceaustralia.com/#privacy",
+      "title": "Privacy Policy · Odds Ace Australia",
+      "file": "privacy.pdf",
+      "bytes": 193255,
+      "pages": 3
+    },
+    {
+      "page": "responsible-gambling",
+      "url": "https://oddsaceaustralia.com/#responsible-gambling",
+      "title": "Responsible gambling · Odds Ace Australia",
+      "file": "responsible-gambling.pdf",
+      "bytes": 170309,
+      "pages": 1
+    },
+    {
+      "page": "about",
+      "url": "https://oddsaceaustralia.com/#about",
+      "title": "About Odds Ace Australia",
+      "file": "about.pdf",
+      "bytes": 188025,
+      "pages": 2
+    },
+    {
+      "page": "method",
+      "url": "https://oddsaceaustralia.com/#method",
+      "title": "Our method · Odds Ace Australia",
+      "file": "method.pdf",
+      "bytes": 201778,
+      "pages": 3
+    },
+    {
+      "page": "faq",
+      "url": "https://oddsaceaustralia.com/#faq",
+      "title": "Frequently asked questions · Odds Ace Australia",
+      "file": "faq.pdf",
+      "bytes": 201614,
+      "pages": 3
+    },
+    {
+      "page": "after-you-join",
+      "url": "https://oddsaceaustralia.com/#after-you-join",
+      "title": "After you join · Odds Ace Australia",
+      "file": "after-you-join.pdf",
+      "bytes": 172084,
+      "pages": 1
+    },
+    {
+      "page": "why-aussie-odds-lag",
+      "url": "https://oddsaceaustralia.com/why-aussie-odds-lag/",
+      "title": "Why Australian odds on US sports lag the American market | Odds Ace Australia",
+      "file": "why-aussie-odds-lag.pdf",
+      "bytes": 202516,
+      "pages": 2
+    },
+    {
+      "page": "home (phone, first screen)",
+      "url": "https://oddsaceaustralia.com/",
+      "file": "home-phone.png",
+      "bytes": 242165
+    }
+  ],
+  "blocked_hosts": [
+    "static.cloudflareinsights.com"
+  ],
+  "note": "Printed from a local copy of the site at site_commit, with the live results data from the data branch. Fonts are the site's own Google Fonts, from tools/fonts on the reports branch."
+}

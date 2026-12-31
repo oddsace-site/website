@@ -1,0 +1,5 @@
+Odds Ace Australia website: versions published from 01/12/2026, 07:51 AEDT to 01/01/2027, 07:50 AEDT
+Each line is one publish to oddsaceaustralia.com (a commit to the site on the main branch of github.com/oddsace-site/website):
+Sydney time, commit, what changed. The exact files of any version: https://github.com/oddsace-site/website/tree/<commit>/site
+
+05/12/2026, 23:03 AEDT  6f933cf  Closing-value tiles: leave NHL out, show paper return on the same alerts
