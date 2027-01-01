@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generated_utc": "2027-01-01T10:20:45Z",
- "updated": "Updated Fri, 1 Jan, 2:48 pm Sydney time.",
+ "generated_utc": "2027-01-01T22:20:46Z",
+ "updated": "Updated Sat, 2 Jan, 2:48 am Sydney time.",
  "rows": [
   {
    "date": "Wed, 23 Dec",
@@ -51033,10 +51033,10 @@
   "clvClosed": 2076,
   "clvBeat": 1760,
   "clvAvg": 9.1,
-  "gapAvg": 12,
+  "gapAvg": 12.1,
   "gapMedian": 10.6,
-  "gapN": 2875,
-  "perDay": 2,
+  "gapN": 2877,
+  "perDay": 3,
   "perDayDays": 7,
   "perDayLow": 0,
   "perDayHigh": 12,
